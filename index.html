@@ -1,0 +1,3042 @@
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website Resmi Gerakan Pramuka Kwartir Ranting Cisaga Masa Bakti 2026–2029. Bergerak Bersama, Berkarya untuk Pramuka." />
+  <meta name="keywords" content="Pramuka, Kwarran Cisaga, Kwartir Ranting Cisaga, Ciamis, Pramuka 2026-2029, Gugus Depan Cisaga" />
+  <title>Gerakan Pramuka Kwarran Cisaga (2026–2029)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green-dark: #0f3d26;
+      --green-deep: #092718;
+      --green-mid: #1b5e3a;
+      --green-light: #e8f5ee;
+      --green-soft: #d1eadc;
+      --gold: #d4a017;
+      --gold-light: #f6e3a1;
+      --gold-dark: #9c7209;
+      --white: #ffffff;
+      --surface: #f7faf8;
+      --text-main: #132219;
+      --text-muted: #52665a;
+      --border: #dce7e0;
+      --shadow-sm: 0 2px 8px rgba(15, 61, 38, 0.06);
+      --shadow-md: 0 10px 25px rgba(15, 61, 38, 0.1);
+      --shadow-lg: 0 18px 40px rgba(9, 39, 24, 0.16);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.25s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--white);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 0 1.5rem; }
+    }
+
+    /* Top Announcement Ticker */
+    .announcement-bar {
+      background: var(--green-deep);
+      color: var(--white);
+      font-size: 0.82rem;
+      padding: 0.55rem 0;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .announcement-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .badge-gold {
+      background: var(--gold);
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .announcement-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+    }
+
+    .btn-admin-top {
+      background: rgba(212, 160, 23, 0.16);
+      color: var(--gold-light);
+      border: 1px solid rgba(212, 160, 23, 0.45);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .btn-admin-top:hover {
+      background: var(--gold);
+      color: var(--green-deep);
+    }
+
+    /* Sticky Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      cursor: pointer;
+    }
+
+    .brand-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-logo {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--gold);
+      padding: 2px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-logo-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: rgba(9, 39, 24, 0.72);
+      border: 1px solid rgba(212, 160, 23, 0.5);
+      padding: 0.45rem 0.9rem 0.45rem 0.45rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero-logo-img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: var(--white);
+      padding: 2px;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+    }
+
+    @media (min-width: 640px) {
+      .brand-title { font-size: 1.05rem; }
+      .brand-sub { font-size: 0.78rem; }
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 0.25rem;
+      flex-wrap: wrap;
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-nav { display: flex; }
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      padding: 0.48rem 0.68rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .nav-btn:hover {
+      background: var(--green-light);
+      color: var(--green-dark);
+    }
+
+    .nav-btn.active {
+      background: var(--green-dark);
+      color: var(--white);
+      box-shadow: inset 0 -2px 0 var(--gold);
+    }
+
+    .mobile-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-actions { display: none; }
+    }
+
+    .hamburger-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--green-dark);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 1.25rem;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      background: var(--white);
+      border-bottom: 2px solid var(--gold);
+      padding: 0.75rem 1rem 1.25rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+      animation: fadeDown 0.2s ease;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .mobile-nav-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+    }
+
+    .mobile-nav-btn {
+      padding: 0.75rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.86rem;
+      text-align: left;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .mobile-nav-btn.active {
+      background: var(--green-dark);
+      color: var(--white);
+      border-color: var(--green-dark);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(125deg, rgba(9, 39, 24, 0.92) 0%, rgba(15, 61, 38, 0.85) 55%, rgba(27, 94, 58, 0.78) 100%),
+                  url('https://placehold.co/1600x800/0f3d26/f6e3a1?text=KWARRAN+CISAGA+2026-2029') center/cover no-repeat;
+      color: var(--white);
+      padding: 3.25rem 0 4rem;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .hero { padding: 4.5rem 0 5.25rem; }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+      }
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(212, 160, 23, 0.18);
+      border: 1px solid rgba(212, 160, 23, 0.55);
+      color: var(--gold-light);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.85rem;
+    }
+
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 2.5rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .hero h1 { font-size: 2.85rem; }
+    }
+
+    .hero-tagline {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-desc {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.98rem;
+      max-width: 620px;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-danger {
+      background: #991b1b;
+      color: var(--white);
+      border-color: #7f1d1d;
+    }
+
+    .btn-danger:hover {
+      background: #7f1d1d;
+    }
+
+    .btn-outline-dark {
+      background: var(--white);
+      color: var(--green-dark);
+      border-color: var(--border);
+    }
+
+    .btn-outline-dark:hover {
+      background: var(--green-light);
+      border-color: var(--green-dark);
+    }
+
+    .form-group {
+      margin-bottom: 0.85rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .form-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .manage-banner {
+      background: var(--green-light);
+      border: 1px solid var(--green-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.86rem;
+    }
+
+    .hero-card {
+      background: rgba(9, 39, 24, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 160, 23, 0.4);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+    }
+
+    .hero-card-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold-light);
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-highlight-item {
+      padding: 0.75rem;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.06);
+      margin-bottom: 0.65rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .hero-highlight-item:last-child { margin-bottom: 0; }
+    .hero-highlight-item:hover { background: rgba(255, 255, 255, 0.14); }
+
+    .hero-highlight-date {
+      font-size: 0.74rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .hero-highlight-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-top: 0.15rem;
+    }
+
+    /* Statistics Strip */
+    .stats-section {
+      margin-top: -2rem;
+      position: relative;
+      z-index: 10;
+      margin-bottom: 2.5rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.15rem;
+      }
+    }
+
+    .stat-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-bottom: 4px solid var(--green-dark);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    .stat-card:nth-child(even) {
+      border-bottom-color: var(--gold);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .stat-value {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+    }
+
+    /* Page Sections */
+    .page-view {
+      display: none;
+      padding: 2rem 0 4rem;
+      min-height: 60vh;
+    }
+
+    .page-view.active {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-block {
+      margin-bottom: 3rem;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--green-light);
+    }
+
+    .section-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      .section-title { font-size: 1.75rem; }
+    }
+
+    /* Sambutan Ketua Box */
+    .sambutan-card {
+      background: linear-gradient(135deg, var(--green-light) 0%, #f4faf6 100%);
+      border: 1px solid var(--green-soft);
+      border-left: 5px solid var(--gold);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .sambutan-card {
+        grid-template-columns: 190px 1fr;
+        padding: 2rem;
+      }
+    }
+
+    .ketua-avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--gold);
+      margin: 0 auto;
+      box-shadow: var(--shadow-md);
+    }
+
+    .sambutan-quote {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      margin-bottom: 0.85rem;
+    }
+
+    .ketua-name {
+      font-weight: 800;
+      color: var(--green-dark);
+      font-size: 1.05rem;
+    }
+
+    .ketua-role {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1024px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-thumb {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: var(--green-light);
+    }
+
+    .card-body {
+      padding: 1.15rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .tag-green {
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-weight: 700;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+    }
+
+    .tag-gold {
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      font-weight: 700;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 0.5rem;
+      line-height: 1.35;
+    }
+
+    .card-excerpt {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .share-group {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .share-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--green-dark);
+      border-radius: 8px;
+      padding: 0.32rem 0.55rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .share-btn:hover {
+      background: var(--green-dark);
+      color: var(--white);
+    }
+
+    /* Filter & Search Bar */
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-input, .filter-select, .form-input, .form-textarea {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      min-height: 42px;
+    }
+
+    .search-input:focus, .filter-select:focus, .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: var(--green-dark);
+      box-shadow: 0 0 0 3px rgba(15, 61, 38, 0.12);
+    }
+
+    .toolbar-search {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .pill-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pill-tab {
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--text-main);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .pill-tab.active {
+      background: var(--green-dark);
+      color: var(--white);
+      border-color: var(--green-dark);
+    }
+
+    /* Info Box & Lists */
+    .info-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .checklist li {
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 0.92rem;
+    }
+
+    .checklist li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    /* Calendar Widget */
+    .calendar-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .calendar-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .calendar-month {
+      font-weight: 800;
+      color: var(--green-dark);
+      font-size: 1.05rem;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 0.35rem;
+      text-align: center;
+    }
+
+    .cal-day-name {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 0.35rem 0;
+    }
+
+    .cal-cell {
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid transparent;
+      position: relative;
+    }
+
+    .cal-cell.empty {
+      background: transparent;
+    }
+
+    .cal-cell.has-event {
+      background: var(--green-light);
+      border-color: var(--gold);
+      color: var(--green-dark);
+      cursor: pointer;
+    }
+
+    .cal-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold-dark);
+      margin-top: 2px;
+    }
+
+    /* Table for Gugus Depan & Documents */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 0.88rem;
+    }
+
+    th {
+      background: var(--green-dark);
+      color: var(--white);
+      text-align: left;
+      padding: 0.8rem 1rem;
+      font-weight: 700;
+    }
+
+    td {
+      padding: 0.78rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: var(--surface); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 39, 24, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 680px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--gold);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 1400;
+      background: var(--green-deep);
+      color: var(--white);
+      border-left: 4px solid var(--gold);
+      padding: 0.8rem 1.1rem;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: none;
+      max-width: 340px;
+    }
+
+    .toast.show {
+      display: block;
+      animation: fadeIn 0.2s ease;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--green-deep);
+      color: rgba(255, 255, 255, 0.88);
+      padding-top: 3rem;
+      border-top: 4px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-bottom: 2.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+    }
+
+    .footer-heading {
+      color: var(--gold-light);
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.85rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.86rem;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, 0.85);
+      cursor: pointer;
+      text-align: left;
+      font-size: 0.86rem;
+      padding: 0.15rem 0;
+    }
+
+    .footer-links button:hover {
+      color: var(--gold-light);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      background: #061b10;
+      padding: 1rem 0;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.72);
+      text-align: center;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 2.25rem 1rem;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement & Quick Admin Bar -->
+  <div class="announcement-bar" role="region" aria-label="Pengumuman Kwartir Ranting">
+    <div class="container announcement-inner">
+      <span class="badge-gold">Info Kwarran</span>
+      <p id="announcementText" class="announcement-text">
+        Selamat datang di Portal Resmi Gerakan Pramuka Kwartir Ranting Cisaga Masa Bakti 2026–2029.
+      </p>
+      <button type="button" class="btn-admin-top" id="openAdminSimBtn" title="Buka Pratinjau Panel Admin /admin.html">
+        Dashboard Admin
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header">
+    <div class="container header-main">
+      <div class="brand" id="brandHomeBtn" role="button" tabindex="0" aria-label="Beranda Kwarran Cisaga">
+        <img
+          src="https://iili.io/Ki3JqDx.png"
+          alt="Logo Gerakan Pramuka Kwarran Cisaga"
+          class="brand-logo"
+          onerror="this.onerror=null;this.src='https://placehold.co/96x96/0f3d26/f6e3a1?text=KWARRAN';"
+        />
+        <div>
+          <div class="brand-title">GERAKAN PRAMUKA KWARRAN CISAGA</div>
+          <div class="brand-sub">Masa Bakti 2026–2029 • Kab. Ciamis</div>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Navigasi Utama">
+        <button type="button" class="nav-btn active" data-route="beranda">Beranda</button>
+        <button type="button" class="nav-btn" data-route="profil">Profil Kwarran</button>
+        <button type="button" class="nav-btn" data-route="struktur">Struktur Organisasi</button>
+        <button type="button" class="nav-btn" data-route="proker">Program Kerja</button>
+        <button type="button" class="nav-btn" data-route="berita">Berita</button>
+        <button type="button" class="nav-btn" data-route="agenda">Agenda</button>
+        <button type="button" class="nav-btn" data-route="galeri">Galeri</button>
+        <button type="button" class="nav-btn" data-route="dokumen">Dokumen</button>
+        <button type="button" class="nav-btn" data-route="gudep">Gugus Depan</button>
+        <button type="button" class="nav-btn" data-route="kontak">Kontak</button>
+      </nav>
+
+      <div class="mobile-actions">
+        <button type="button" class="hamburger-btn" id="mobileMenuBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Menu Navigasi Mobile">
+      <div class="container">
+        <div class="mobile-nav-grid">
+          <button type="button" class="mobile-nav-btn active" data-route="beranda">Beranda</button>
+          <button type="button" class="mobile-nav-btn" data-route="profil">Profil Kwarran</button>
+          <button type="button" class="mobile-nav-btn" data-route="struktur">Struktur Organisasi</button>
+          <button type="button" class="mobile-nav-btn" data-route="proker">Program Kerja</button>
+          <button type="button" class="mobile-nav-btn" data-route="berita">Berita</button>
+          <button type="button" class="mobile-nav-btn" data-route="agenda">Agenda</button>
+          <button type="button" class="mobile-nav-btn" data-route="galeri">Galeri</button>
+          <button type="button" class="mobile-nav-btn" data-route="dokumen">Dokumen</button>
+          <button type="button" class="mobile-nav-btn" data-route="gudep">Gugus Depan</button>
+          <button type="button" class="mobile-nav-btn" data-route="kontak">Kontak</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="mainContent">
+
+    <!-- ==================== 1. BERANDA ==================== -->
+    <section id="view-beranda" class="page-view active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-logo-box">
+              <img
+                src="https://iili.io/Ki3JqDx.png"
+                alt="Logo Kwarran Cisaga"
+                class="hero-logo-img"
+                onerror="this.onerror=null;this.src='https://placehold.co/96x96/0f3d26/f6e3a1?text=CISAGA';"
+              />
+              <span class="hero-pill" style="margin-bottom:0; background:transparent; border:none; padding:0;">Kwartir Ranting Cisaga • Masa Bakti 2026–2029</span>
+            </div>
+            <h1>GERAKAN PRAMUKA<br/>KWARRAN CISAGA</h1>
+            <p class="hero-tagline">BERGERAK BERSAMA, BERKARYA UNTUK PRAMUKA</p>
+            <p class="hero-desc">
+              Wadah pembinaan karakter, kepemimpinan, dan pengabdian generasi muda Pramuka di wilayah Kecamatan Cisaga, Kabupaten Ciamis, menuju generasi berintegritas dan berdaya saing.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold" data-go="profil">Profil &amp; Sambutan Ketua</button>
+              <button type="button" class="btn btn-outline-white" data-go="berita">Berita Terbaru</button>
+              <button type="button" class="btn btn-outline-white" data-go="agenda">Agenda Terdekat</button>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Sorotan Kegiatan Terdekat">
+            <div class="hero-card-title">Agenda Terdekat Kwarran</div>
+            <div id="heroAgendaList"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Statistik Informasi -->
+      <div class="container stats-section">
+        <div class="stats-grid" id="statsGrid"></div>
+      </div>
+
+      <div class="container">
+        <!-- Sambutan Ketua Kwarran -->
+        <div class="section-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Pimpinan Kwartir Ranting</div>
+              <h2 class="section-title">Sambutan Ketua Kwarran Cisaga</h2>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" data-go="profil">Selengkapnya di Profil</button>
+          </div>
+          <div class="sambutan-card" id="homeSambutanBox"></div>
+        </div>
+
+        <!-- Berita Terbaru -->
+        <div class="section-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Kabar &amp; Informasi</div>
+              <h2 class="section-title">Berita Terbaru</h2>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" data-go="berita">Semua Berita</button>
+          </div>
+          <div class="grid-3" id="homeBeritaGrid"></div>
+        </div>
+
+        <!-- Agenda Terdekat -->
+        <div class="section-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Jadwal Kegiatan</div>
+              <h2 class="section-title">Agenda Terdekat</h2>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" data-go="agenda">Kalender &amp; Agenda</button>
+          </div>
+          <div class="grid-3" id="homeAgendaGrid"></div>
+        </div>
+
+        <!-- Dokumentasi Kegiatan -->
+        <div class="section-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Galeri Digital</div>
+              <h2 class="section-title">Dokumentasi Kegiatan</h2>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" data-go="galeri">Buka Galeri</button>
+          </div>
+          <div class="grid-3" id="homeGaleriGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. PROFIL KWARRAN ==================== -->
+    <section id="view-profil" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Tentang Organisasi</div>
+            <h1 class="section-title">Profil Kwarran Cisaga (2026–2029)</h1>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="sambutan-card" id="profilSambutanBox"></div>
+        </div>
+
+        <div class="grid-2 section-block">
+          <div class="info-panel">
+            <div class="section-kicker">Perjalanan Organisasi</div>
+            <h2 class="card-title" style="font-size:1.2rem;">Sejarah Kwarran Cisaga</h2>
+            <p id="profilSejarah" style="font-size:0.92rem; color:var(--text-main);"></p>
+          </div>
+          <div class="info-panel">
+            <div class="section-kicker">Arah Kebijakan</div>
+            <h2 class="card-title" style="font-size:1.2rem;">Visi &amp; Misi</h2>
+            <p style="font-weight:700; color:var(--green-dark); margin-bottom:0.5rem;">Visi:</p>
+            <p id="profilVisi" style="font-size:0.92rem; margin-bottom:1rem;"></p>
+            <p style="font-weight:700; color:var(--green-dark); margin-bottom:0.4rem;">Misi:</p>
+            <ul class="checklist" id="profilMisiList"></ul>
+          </div>
+        </div>
+
+        <div class="grid-2 section-block">
+          <div class="info-panel">
+            <div class="section-kicker">Sasaran Pembinaan</div>
+            <h2 class="card-title" style="font-size:1.2rem;">Tujuan Organisasi</h2>
+            <ul class="checklist" id="profilTujuanList"></ul>
+          </div>
+          <div class="info-panel">
+            <div class="section-kicker">Tim Kerja Ranting</div>
+            <h2 class="card-title" style="font-size:1.2rem;">Bidang &amp; Andalan Ranting</h2>
+            <div id="profilBidangList" style="display:flex; flex-direction:column; gap:0.75rem;"></div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Kepengurusan Masa Bakti 2026–2029</div>
+              <h2 class="section-title">Profil Pengurus</h2>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" data-go="struktur">Lihat Bagan Struktur</button>
+          </div>
+          <div class="grid-3" id="profilPengurusGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. STRUKTUR ORGANISASI ==================== -->
+    <section id="view-struktur" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Tata Kelola Ranting</div>
+            <h1 class="section-title">Struktur Organisasi Kwarran Cisaga</h1>
+          </div>
+          <button type="button" class="btn btn-gold" id="addStrukturBtn">+ Tambah Pengurus</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola susunan pengurus Kwarran Cisaga masa bakti 2026–2029: tambah pengurus baru, edit jabatan/nama/foto, atau hapus data pengurus.</span>
+          <span class="tag-green" id="strukturCountBadge">0 Pengurus</span>
+        </div>
+
+        <p style="color:var(--text-muted); margin-bottom:1.5rem; max-width:760px;">
+          Susunan kepengurusan Kwartir Ranting Gerakan Pramuka Cisaga masa bakti 2026–2029 yang dikelola secara terstruktur dan dapat diperbarui melalui Dashboard Admin.
+        </p>
+        <div class="grid-3" id="strukturGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROGRAM KERJA ==================== -->
+    <section id="view-proker" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Rencana Strategis &amp; Tahunan</div>
+            <h1 class="section-title">Program Kerja Masa Bakti 2026–2029</h1>
+          </div>
+        </div>
+        <div class="toolbar">
+          <div class="pill-tabs" id="prokerFilterTabs">
+            <button type="button" class="pill-tab active" data-proker="Semua">Semua Bidang</button>
+            <button type="button" class="pill-tab" data-proker="Binamuda">Binamuda</button>
+            <button type="button" class="pill-tab" data-proker="Binawasa">Binawasa</button>
+            <button type="button" class="pill-tab" data-proker="Orgakum">Orgakum</button>
+            <button type="button" class="pill-tab" data-proker="Abdimas & Humas">Abdimas &amp; Humas</button>
+            <button type="button" class="pill-tab" data-proker="Keuangan">Keuangan</button>
+          </div>
+        </div>
+        <div class="grid-2" id="prokerGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. BERITA ==================== -->
+    <section id="view-berita" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Publikasi Resmi</div>
+            <h1 class="section-title">Berita &amp; Warta Pramuka Cisaga</h1>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-search">
+            <input type="search" id="beritaSearchInput" class="search-input" placeholder="Cari judul, isi berita, atau penulis..." aria-label="Cari berita" />
+          </div>
+          <div class="pill-tabs" id="beritaCategoryTabs">
+            <button type="button" class="pill-tab active" data-cat="Semua">Semua</button>
+            <button type="button" class="pill-tab" data-cat="Kegiatan Ranting">Kegiatan Ranting</button>
+            <button type="button" class="pill-tab" data-cat="Gugus Depan">Gugus Depan</button>
+            <button type="button" class="pill-tab" data-cat="Diklat & Kursus">Diklat &amp; Kursus</button>
+            <button type="button" class="pill-tab" data-cat="Pengumuman">Pengumuman</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="beritaListGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. AGENDA ==================== -->
+    <section id="view-agenda" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Jadwal &amp; Pelaksanaan</div>
+            <h1 class="section-title">Agenda Kegiatan Kwarran Cisaga</h1>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <div>
+            <h2 class="card-title" style="font-size:1.15rem; margin-bottom:1rem;">Daftar Agenda Kegiatan</h2>
+            <div id="agendaCardsList" style="display:flex; flex-direction:column; gap:1rem;"></div>
+          </div>
+          <div>
+            <h2 class="card-title" style="font-size:1.15rem; margin-bottom:1rem;">Kalender Kegiatan</h2>
+            <div class="calendar-box" id="calendarBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. GALERI ==================== -->
+    <section id="view-galeri" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Dokumentasi Foto &amp; Video</div>
+            <h1 class="section-title">Galeri Digital Kwarran Cisaga</h1>
+          </div>
+          <button type="button" class="btn btn-gold" id="addGaleriBtn">+ Tambah Foto / Media</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola dokumentasi foto dan video: tambah item baru, edit judul/keterangan/foto, atau hapus dokumentasi.</span>
+          <span class="tag-green" id="galeriCountBadge">0 Item</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="pill-tabs" id="galeriFilterTabs">
+            <button type="button" class="pill-tab active" data-galeri="Semua">Semua</button>
+            <button type="button" class="pill-tab" data-galeri="Perkemahan">Perkemahan</button>
+            <button type="button" class="pill-tab" data-galeri="Pelatihan & Kursus">Pelatihan &amp; Kursus</button>
+            <button type="button" class="pill-tab" data-galeri="Pengabdian Masyarakat">Pengabdian Masyarakat</button>
+            <button type="button" class="pill-tab" data-galeri="Seremonial & Rapat">Seremonial &amp; Rapat</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="galeriGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. DOKUMEN ==================== -->
+    <section id="view-dokumen" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Arsip &amp; Administrasi</div>
+            <h1 class="section-title">Pusat Dokumen Kwarran Cisaga</h1>
+          </div>
+          <button type="button" class="btn btn-gold" id="addDokumenBtn">+ Tambah Dokumen PDF</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Unggah, perbarui berkas PDF, edit informasi arsip, atau hapus dokumen SK, edaran, proker, juknis, dan formulir.</span>
+          <span class="tag-green" id="dokumenCountBadge">0 Dokumen</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-search">
+            <input type="search" id="dokumenSearchInput" class="search-input" placeholder="Cari nomor atau judul dokumen..." aria-label="Cari dokumen" />
+          </div>
+          <select id="dokumenCategorySelect" class="filter-select" style="max-width:260px;" aria-label="Filter kategori dokumen">
+            <option value="Semua">Semua Kategori Dokumen</option>
+            <option value="SK">SK</option>
+            <option value="Surat Edaran">Surat Edaran</option>
+            <option value="Program Kerja">Program Kerja</option>
+            <option value="Petunjuk Teknis">Petunjuk Teknis</option>
+            <option value="Materi Kepramukaan">Materi Kepramukaan</option>
+            <option value="Laporan Kegiatan">Laporan Kegiatan</option>
+            <option value="Formulir">Formulir</option>
+            <option value="Dokumen Lainnya">Dokumen Lainnya</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Judul Dokumen</th>
+                <th>Kategori</th>
+                <th>Tanggal</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="dokumenTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== 9. GUGUS DEPAN ==================== -->
+    <section id="view-gudep" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Satuan Pembinaan</div>
+            <h1 class="section-title">Data Gugus Depan Wilayah Cisaga</h1>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-search">
+            <input type="search" id="gudepSearchInput" class="search-input" placeholder="Cari nomor gugus depan, pangkalan, atau desa..." aria-label="Cari gugus depan" />
+          </div>
+          <select id="gudepJenjangSelect" class="filter-select" style="max-width:220px;" aria-label="Filter jenjang gugus depan">
+            <option value="Semua">Semua Golongan / Jenjang</option>
+            <option value="Siaga (SD/MI)">Siaga (SD/MI)</option>
+            <option value="Penggalang (SMP/MTs)">Penggalang (SMP/MTs)</option>
+            <option value="Penegak (SMA/SMK/MA)">Penegak (SMA/SMK/MA)</option>
+            <option value="Pangkalan Lengkap">Pangkalan Lengkap</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>No. Gudep</th>
+                <th>Pangkalan / Satuan</th>
+                <th>Golongan / Jenjang</th>
+                <th>Desa / Wilayah</th>
+                <th>Pembina</th>
+              </tr>
+            </thead>
+            <tbody id="gudepTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. KONTAK ==================== -->
+    <section id="view-kontak" class="page-view">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Hubungi Sekretariat</div>
+            <h1 class="section-title">Kontak Kwarran Cisaga</h1>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <div class="info-panel">
+            <h2 class="card-title" style="font-size:1.15rem; margin-bottom:1rem;">Informasi Sekretariat</h2>
+            <p style="margin-bottom:0.75rem;"><strong>Alamat:</strong><br/><span id="kontakAlamat">Jl. Raya Cisaga No. 128, Kecamatan Cisaga, Kabupaten Ciamis, Jawa Barat 46386</span></p>
+            <p style="margin-bottom:0.75rem;"><strong>Email Resmi:</strong><br/><span id="kontakEmail">kwarrancisaga2629@gmail.com</span></p>
+            <p style="margin-bottom:0.75rem;"><strong>Telepon / WhatsApp:</strong><br/><span id="kontakTelepon">+62 812-2345-6789</span></p>
+            <p style="margin-bottom:1.25rem;"><strong>Jam Layanan Sekretariat:</strong><br/>Senin – Sabtu, 08.00 – 15.00 WIB</p>
+            <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary btn-sm" id="copyEmailBtn">Salin Email</button>
+              <button type="button" class="btn btn-soft btn-sm" id="waSekretariatBtn">Chat WhatsApp</button>
+            </div>
+          </div>
+
+          <div class="info-panel">
+            <h2 class="card-title" style="font-size:1.15rem; margin-bottom:0.5rem;">Kirim Pesan ke Kwarran</h2>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
+              Sampaikan pertanyaan, koordinasi kegiatan gugus depan, atau informasi resmi kepada pengurus Kwarran Cisaga.
+            </p>
+            <form id="contactForm" style="display:flex; flex-direction:column; gap:0.85rem;">
+              <div>
+                <label for="senderName" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.3rem;">Nama Lengkap / Pangkalan</label>
+                <input type="text" id="senderName" class="form-input" required placeholder="Contoh: Kak Ahmad Fauzi — SDN 1 Cisaga" />
+              </div>
+              <div>
+                <label for="senderEmail" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.3rem;">Email atau No. WhatsApp</label>
+                <input type="text" id="senderEmail" class="form-input" required placeholder="nama@email.com atau 08xxxxxxxxxx" />
+              </div>
+              <div>
+                <label for="senderMessage" style="display:block; font-size:0.84rem; font-weight:600; margin-bottom:0.3rem;">Pesan</label>
+                <textarea id="senderMessage" rows="4" class="form-textarea" required placeholder="Tuliskan pesan atau keperluan koordinasi..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Official Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading">Gerakan Pramuka Kwarran Cisaga</div>
+          <p style="font-size:0.86rem; margin-bottom:0.65rem; color:var(--gold-light); font-weight:700;">
+            BERGERAK BERSAMA, BERKARYA UNTUK PRAMUKA
+          </p>
+          <p style="font-size:0.84rem; line-height:1.6;">
+            Portal informasi digital resmi Kwartir Ranting Gerakan Pramuka Cisaga Masa Bakti 2026–2029, Kecamatan Cisaga, Kabupaten Ciamis, Jawa Barat.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Menu Utama</div>
+          <ul class="footer-links">
+            <li><button type="button" data-go="beranda">Beranda</button></li>
+            <li><button type="button" data-go="profil">Profil Kwarran</button></li>
+            <li><button type="button" data-go="struktur">Struktur Organisasi</button></li>
+            <li><button type="button" data-go="proker">Program Kerja</button></li>
+            <li><button type="button" data-go="gudep">Gugus Depan</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Layanan Informasi</div>
+          <ul class="footer-links">
+            <li><button type="button" data-go="berita">Berita Terbaru</button></li>
+            <li><button type="button" data-go="agenda">Agenda &amp; Kalender</button></li>
+            <li><button type="button" data-go="galeri">Galeri Digital</button></li>
+            <li><button type="button" data-go="dokumen">Pusat Dokumen</button></li>
+            <li><button type="button" data-go="kontak">Kontak Sekretariat</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Sekretariat &amp; Admin</div>
+          <p style="font-size:0.84rem; margin-bottom:0.4rem;">Jl. Raya Cisaga No. 128, Cisaga, Ciamis</p>
+          <p style="font-size:0.84rem; margin-bottom:0.85rem;">Email: kwarrancisaga2629@gmail.com</p>
+          <button type="button" class="btn btn-gold btn-sm" id="footerAdminBtn">Akses Panel Admin (/admin.html)</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        © 2026–2029 Gerakan Pramuka Kwartir Ranting Cisaga • Seluruh Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <span id="modalBadge" class="tag-gold"></span>
+          <h2 id="modalTitle" class="card-title" style="font-size:1.25rem; margin-top:0.4rem; margin-bottom:0;"></h2>
+          <p id="modalMeta" style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;"></p>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Tutup jendela">✕</button>
+      </div>
+      <div id="modalBody" style="font-size:0.93rem; line-height:1.7;"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /**
+       * KWARRAN CISAGA DIGITAL 2026–2029
+       * Initial state & interactive portal logic.
+       * When connected to Firebase Firestore in production, replace `portalState`
+       * hydrated values with live Firestore `onSnapshot` listeners.
+       */
+      const portalState = {
+        announcement: "Rapat Kerja Ranting (Rakeran) Kwarran Cisaga Masa Bakti 2026–2029 segera digelar. Gugus depan diharapkan melengkapi administrasi dan data pembina.",
+        stats: {
+          gudepCount: 48,
+          anggotaCount: 3420,
+          pembinaCount: 164,
+          agendaCount: 18
+        },
+        profil: {
+          ketuaNama: "Iis Sulastri, S.Pd.M.Pd",
+          ketuaJabatan: "Ketua Kwartir Ranting Cisaga (Masa Bakti 2026–2029)",
+          ketuaFoto: "https://iili.io/ooGvjwb.jpg",
+          sambutan:
+            "Salam Pramuka! Atas rahmat Tuhan Yang Maha Esa, Gerakan Pramuka Kwartir Ranting Cisaga masa bakti 2026–2029 berkomitmen memperkuat pembinaan peserta didik dan anggota dewasa di seluruh gugus depan. Dengan semangat Bergerak Bersama, Berkarya untuk Pramuka, mari kita wujudkan kepramukaan Cisaga yang adaptif, berkarakter, dan berdampak nyata bagi masyarakat.",
+          sejarah:
+            "Gerakan Pramuka Kwartir Ranting Cisaga tumbuh dan berkembang bersama dinamika pendidikan serta kemasyarakatan di wilayah Kecamatan Cisaga, Kabupaten Ciamis. Berakar dari semangat kepanduan dan pembinaan generasi muda, Kwarran Cisaga secara berkesinambungan membina gugus depan Siaga, Penggalang, dan Penegak agar menjadi kader bangsa yang tangguh dan berakhlak mulia.",
+          visi:
+            "Mewujudkan Gerakan Pramuka Kwarran Cisaga sebagai pusat pembinaan karakter generasi muda yang unggul, berintegritas, berwawasan lingkungan, dan berdaya saing digital pada masa bakti 2026–2029.",
+          misi: [
+            "Mengoptimalkan pembinaan peserta didik di gugus depan secara terukur, menyenangkan, dan sesuai Prinsip Dasar serta Metode Kepramukaan.",
+            "Meningkatkan kapasitas, kualifikasi, dan kesejahteraan pembina serta pelatih pembina Pramuka.",
+            "Memperkuat tata kelola organisasi, kehumasan digital, dan kemitraan strategis lintas sektor.",
+            "Menggerakkan Pramuka dalam kegiatan bakti masyarakat, pelestarian lingkungan, dan kesiapsiagaan bencana."
+          ],
+          tujuan: [
+            "Membentuk anggota Pramuka yang memiliki kepribadian beriman, bertakwa, berdisiplin, dan cinta tanah air.",
+            "Menghasilkan gugus depan aktif, tertib administrasi, dan berprestasi di tingkat ranting, cabang, maupun daerah.",
+            "Mendorong kemandirian dan kreativitas Pramuka Penegak dan Penggalang melalui karya nyata."
+          ],
+          bidang: [
+            { nama: "Bidang Pembinaan Anggota Muda (Binamuda)", tugas: "Pengelolaan kegiatan Siaga, Penggalang, Penegak, lomba tingkat, jambore ranting, dan gladian." },
+            { nama: "Bidang Pembinaan Anggota Dewasa (Binawasa)", tugas: "Peningkatan mutu pembina melalui KMD, KML, karang pamitran, dan pendampingan gugus depan." },
+            { nama: "Bidang Organisasi, Sarana & Hukum (Orgakum)", tugas: "Pendataan gugus depan, tata kelola regulasi ranting, serta dukungan sarana prasarana." },
+            { nama: "Bidang Abdimas & Kehumasan (Abdimas Humas)", tugas: "Publikasi digital, dokumentasi kegiatan, pramuka peduli, dan bakti masyarakat." },
+            { nama: "Bidang Keuangan, Usaha & Dana", tugas: "Pengelolaan anggaran kwartir, iuran/kewirausahaan ranting, serta akuntabilitas keuangan." }
+          ]
+        },
+        struktur: [
+          { jabatan: "Ketua Kwartir Ranting", nama: "Iis Sulastri, S.Pd.M.Pd", bidang: "Pimpinan Kwarran", foto: "https://iili.io/ooGvjwb.jpg" },
+          { jabatan: "Wakil Ketua / Binamuda", nama: "Kak Dra. Nia Kurniasih, M.Pd.", bidang: "Pembinaan Anggota Muda", foto: "https://placehold.co/300x300/1b5e3a/ffffff?text=Waka+Binamuda" },
+          { jabatan: "Wakil Ketua / Binawasa", nama: "Kak Dedi Supriadi, S.Pd.", bidang: "Pembinaan Anggota Dewasa", foto: "https://placehold.co/300x300/1b5e3a/ffffff?text=Waka+Binawasa" },
+          { jabatan: "Sekretaris Ranting", nama: "Kak Rizky Pratama, S.Kom.", bidang: "Kesekretariatan & Administrasi", foto: "https://placehold.co/300x300/0f3d26/f6e3a1?text=Sekretaris" },
+          { jabatan: "Bendahara Ranting", nama: "Kak Hj. Lilis Suryani, S.E.", bidang: "Keuangan & Perlengkapan", foto: "https://placehold.co/300x300/0f3d26/f6e3a1?text=Bendahara" },
+          { jabatan: "Andalan Humas & Teknologi", nama: "Kak Fajar Nugraha, S.Pd.", bidang: "Abdimas & Publikasi Digital", foto: "https://placehold.co/300x300/1b5e3a/ffffff?text=Humas+IT" }
+        ],
+        proker: [
+          { kode: "PRK-26-01", judul: "Jambore Ranting & Gladian Pimpinan Regu Cisaga", bidang: "Binamuda", tahun: "2026", status: "Terjadwal", deskripsi: "Pertemuan besar Penggalang se-Kwarran Cisaga untuk melatih kepemimpinan, keterampilan kepramukaan, dan persaudaraan." },
+          { kode: "PRK-26-02", judul: "Karang Pamitran & Peningkatan Mutu Pembina", bidang: "Binawasa", tahun: "2026", status: "Berjalan", deskripsi: "Forum penyegaran metode pembinaan peserta didik serta pendampingan kurikulum kepramukaan di gugus depan." },
+          { kode: "PRK-26-03", judul: "Digitalisasi Pendataan Gugus Depan & Potensi", bidang: "Orgakum", tahun: "2026", status: "Berjalan", deskripsi: "Pemutakhiran basis data gugus depan, pembina, dan peserta didik terintegrasi untuk seluruh desa di Cisaga." },
+          { kode: "PRK-26-04", judul: "Gerakan Pramuka Peduli Lingkungan & Kebersihan", bidang: "Abdimas & Humas", tahun: "2026–2027", status: "Terjadwal", deskripsi: "Aksi penanaman pohon, edukasi pengelolaan sampah, dan tanggap darurat bersama satuan karya dan gugus depan." },
+          { kode: "PRK-27-01", judul: "Kursus Mahir Dasar (KMD) Tingkat Ranting", bidang: "Binawasa", tahun: "2027", status: "Perencanaan", deskripsi: "Pelatihan dasar bagi calon pembina di pangkalan SD/MI, SMP/MTs, dan SMA/SMK/MA se-Kecamatan Cisaga." },
+          { kode: "PRK-27-02", judul: "Penguatan Kemandirian & Usaha Kwartir Ranting", bidang: "Keuangan", tahun: "2026–2029", status: "Berjalan", deskripsi: "Pengelolaan unit usaha dan dukungan pendanaan kegiatan kepramukaan secara transparan dan akuntabel." }
+        ],
+        berita: [
+          {
+            id: "brt-1",
+            judul: "Pelantikan Pengurus Kwarran Cisaga Masa Bakti 2026–2029 Berlangsung Khidmat",
+            kategori: "Kegiatan Ranting",
+            tanggal: "2026-11-18",
+            penulis: "Tim Kominfo Kwarran Cisaga",
+            status: "Publikasi",
+            gambar: "https://placehold.co/600x400/0f3d26/f6e3a1?text=Pelantikan+Kwarran+Cisaga",
+            isi: "Pengurus Kwartir Ranting Gerakan Pramuka Cisaga masa bakti 2026–2029 resmi dilantik sebagai langkah awal melanjutkan pembinaan kepramukaan di seluruh gugus depan. Dalam sambutannya, pimpinan menegaskan komitmen kolaborasi antara gugus depan, pemerintah kecamatan, dan masyarakat agar kegiatan Pramuka semakin bermakna bagi generasi muda Cisaga."
+          },
+          {
+            id: "brt-2",
+            judul: "Persiapan Rakeran & Pemutakhiran Data Gugus Depan Se-Kecamatan Cisaga",
+            kategori: "Pengumuman",
+            tanggal: "2026-11-28",
+            penulis: "Sekretariat Kwarran",
+            status: "Publikasi",
+            gambar: "https://placehold.co/600x400/1b5e3a/ffffff?text=Rakeran+Gugus+Depan",
+            isi: "Dalam rangka menyusun rencana kerja tahunan yang terarah, Kwarran Cisaga mengimbau seluruh pembina gugus depan untuk memperbarui data satuan, jumlah peserta didik, serta usulan program prioritas sebelum pelaksanaan Rapat Kerja Ranting."
+          },
+          {
+            id: "brt-3",
+            judul: "Workshop Kehumasan & Dokumentasi Digital bagi Pembina dan Penegak",
+            kategori: "Diklat & Kursus",
+            tanggal: "2026-12-02",
+            penulis: "Bidang Abdimas & Humas",
+            status: "Publikasi",
+            gambar: "https://placehold.co/600x400/0f3d26/ffffff?text=Workshop+Media+Pramuka",
+            isi: "Guna memperluas jangkauan informasi positif kegiatan Pramuka, Kwarran Cisaga mengadakan sesi pembekalan penulisan berita, fotografi kegiatan lapangan, dan publikasi digital yang beretika bagi perwakilan pangkalan dan Dewan Kerja Ranting."
+          }
+        ],
+        agenda: [
+          {
+            id: "agd-1",
+            judul: "Rapat Kerja Ranting (Rakeran) Kwarran Cisaga",
+            tanggal: "2026-12-12",
+            lokasi: "Aula Kecamatan Cisaga",
+            kategori: "Rapat & Koordinasi",
+            poster: "https://placehold.co/600x360/0f3d26/f6e3a1?text=Rakeran+Kwarran+Cisaga",
+            deskripsi: "Penyusunan dan sinkronisasi program kerja tahunan serta evaluasi administrasi gugus depan masa bakti 2026–2029."
+          },
+          {
+            id: "agd-2",
+            judul: "Karang Pamitran Pembina Gugus Depan",
+            tanggal: "2026-12-20",
+            lokasi: "Bumi Perkemahan Ranting Cisaga",
+            kategori: "Pembinaan Dewasa",
+            poster: "https://placehold.co/600x360/1b5e3a/ffffff?text=Karang+Pamitran+Cisaga",
+            deskripsi: "Pertemuan silaturahmi, berbagi praktik baik pembinaan, dan pemantapan metode kepramukaan tingkat ranting."
+          },
+          {
+            id: "agd-3",
+            judul: "Aksi Bersih & Penghijauan Pramuka Peduli",
+            tanggal: "2026-12-27",
+            lokasi: "Lingkungan Sekitar Cisaga",
+            kategori: "Pengabdian Masyarakat",
+            poster: "https://placehold.co/600x360/0f3d26/ffffff?text=Pramuka+Peduli+Cisaga",
+            deskripsi: "Kegiatan bakti lingkungan melibatkan Pramuka Penggalang dan Penegak bersama unsur masyarakat setempat."
+          }
+        ],
+        galeri: [
+          {
+            id: "glr-1",
+            judul: "Upacara Peringatan Hari Pramuka Tingkat Ranting",
+            kategori: "Seremonial & Rapat",
+            tipe: "Foto",
+            mediaUrl: "https://placehold.co/600x400/0f3d26/f6e3a1?text=Upacara+Hari+Pramuka",
+            keterangan: "Barisan peserta didik dan pembina gugus depan mengikuti upacara dengan penuh khidmat."
+          },
+          {
+            id: "glr-2",
+            judul: "Latihan Keterampilan Kepramukaan & Pionering",
+            kategori: "Perkemahan",
+            tipe: "Foto",
+            mediaUrl: "https://placehold.co/600x400/1b5e3a/ffffff?text=Pionering+Pramuka",
+            keterangan: "Penggalang mempraktikkan simpul dan ikatan dalam kegiatan latihan gabungan ranting."
+          },
+          {
+            id: "glr-3",
+            judul: "Pembekalan Pembina & Pengurus Ranting",
+            kategori: "Pelatihan & Kursus",
+            tipe: "Video",
+            mediaUrl: "https://placehold.co/600x400/0f3d26/ffffff?text=Dokumentasi+Video+Kwarran",
+            keterangan: "Cuplikan dokumentasi kegiatan pembekalan dan koordinasi pembinaan kepramukaan Kwarran Cisaga."
+          }
+        ],
+        dokumen: [
+          { id: "dok-1", judul: "SK Susunan Pengurus Kwarran Cisaga Masa Bakti 2026–2029", kategori: "SK", tanggal: "2026-11-15", fileUrl: "#dokumen-sk-2026" },
+          { id: "dok-2", judul: "Surat Edaran Pelaksanaan Rakeran & Pendataan Gugus Depan", kategori: "Surat Edaran", tanggal: "2026-11-25", fileUrl: "#dokumen-se-rakeran" },
+          { id: "dok-3", judul: "Pokok-Pokok Program Kerja Kwarran Cisaga 2026–2029", kategori: "Program Kerja", tanggal: "2026-11-26", fileUrl: "#dokumen-proker-2629" },
+          { id: "dok-4", judul: "Petunjuk Teknis Administrasi & Potensi Gugus Depan", kategori: "Petunjuk Teknis", tanggal: "2026-11-29", fileUrl: "#dokumen-juknis-gudep" },
+          { id: "dok-5", judul: "Formulir Registrasi & Pembaruan Data Gugus Depan", kategori: "Formulir", tanggal: "2026-12-01", fileUrl: "#dokumen-form-gudep" }
+        ],
+        gudep: [
+          { noGudep: "01.001 – 01.002", pangkalan: "SDN 1 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Sutisna, S.Pd." },
+          { noGudep: "01.003 – 01.004", pangkalan: "SDN 2 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Yeti Nurhayati, S.Pd." },
+          { noGudep: "01.005 – 01.006", pangkalan: "SMPN 1 Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Cisaga", pembina: "Kak Ujang Hidayat, S.Pd." },
+          { noGudep: "01.007 – 01.008", pangkalan: "MTs Negeri Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Karyamulya", pembina: "Kak Siti Aminah, S.Ag." },
+          { noGudep: "01.009 – 01.010", pangkalan: "SMAN 1 Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Cisaga", pembina: "Kak Hendriawan, M.Pd." },
+          { noGudep: "01.011 – 01.012", pangkalan: "SMK Ma'arif Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Bangbayang", pembina: "Kak Toni Kusuma, S.Kom." }
+        ],
+        kontak: {
+          alamat: "Jl. Raya Cisaga No. 128, Kecamatan Cisaga, Kabupaten Ciamis, Jawa Barat 46386",
+          email: "kwarrancisaga2629@gmail.com",
+          telepon: "+62 812-2345-6789"
+        }
+      };
+
+      const uiState = {
+        route: "beranda",
+        beritaCategory: "Semua",
+        beritaQuery: "",
+        prokerBidang: "Semua",
+        galeriCategory: "Semua",
+        dokumenCategory: "Semua",
+        dokumenQuery: "",
+        gudepJenjang: "Semua",
+        gudepQuery: "",
+        calendarYear: 2026,
+        calendarMonth: 11 // December (0-indexed)
+      };
+
+      function showToast(message) {
+        const toast = document.getElementById("toastBox");
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => toast.classList.remove("show"), 3200);
+      }
+
+      function formatDateID(dateStr) {
+        try {
+          const d = new Date(dateStr + "T00:00:00");
+          if (Number.isNaN(d.getTime())) return dateStr;
+          return d.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+        } catch (err) {
+          return dateStr;
+        }
+      }
+
+      function escapeHTML(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function setRoute(routeName) {
+        const targetSection = document.getElementById("view-" + routeName);
+        if (!targetSection) return;
+
+        uiState.route = routeName;
+
+        document.querySelectorAll(".page-view").forEach((sec) => {
+          sec.classList.toggle("active", sec.id === "view-" + routeName);
+        });
+
+        document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-route") === routeName);
+        });
+
+        const drawer = document.getElementById("mobileDrawer");
+        const menuBtn = document.getElementById("mobileMenuBtn");
+        drawer.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function openModal(badge, title, meta, bodyHTML) {
+        document.getElementById("modalBadge").textContent = badge;
+        document.getElementById("modalTitle").textContent = title;
+        document.getElementById("modalMeta").textContent = meta;
+        document.getElementById("modalBody").innerHTML = bodyHTML;
+        document.getElementById("detailModal").classList.add("open");
+      }
+
+      function closeModal() {
+        document.getElementById("detailModal").classList.remove("open");
+      }
+
+      /**
+       * Membaca file unggahan (foto/PDF) menjadi Object URL agar dapat
+       * langsung dipratinjau, diganti, atau diunduh tanpa memblokir UI.
+       */
+      function readUploadedFile(fileInput, fallbackUrl) {
+        const file = fileInput && fileInput.files && fileInput.files[0];
+        if (!file) {
+          return Promise.resolve({
+            url: fallbackUrl,
+            fileName: ""
+          });
+        }
+        return new Promise((resolve, reject) => {
+          try {
+            const objectUrl = URL.createObjectURL(file);
+            resolve({
+              url: objectUrl,
+              fileName: file.name
+            });
+          } catch (err) {
+            reject(err);
+          }
+        });
+      }
+
+      function openGaleriFormModal(editItem = null) {
+        const isEdit = Boolean(editItem);
+        const item = editItem || {
+          id: "",
+          judul: "",
+          kategori: "Perkemahan",
+          tipe: "Foto",
+          mediaUrl: "https://placehold.co/600x400/0f3d26/f6e3a1?text=Dokumentasi+Kwarran",
+          keterangan: ""
+        };
+
+        const categories = [
+          "Perkemahan",
+          "Pelatihan & Kursus",
+          "Pengabdian Masyarakat",
+          "Seremonial & Rapat"
+        ];
+
+        const catOptions = categories
+          .map((c) => `<option value="${escapeHTML(c)}" ${item.kategori === c ? "selected" : ""}>${escapeHTML(c)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="galeriForm">
+            <div class="form-group">
+              <label class="form-label" for="galeriJudulInput">Judul Foto / Dokumentasi</label>
+              <input type="text" id="galeriJudulInput" class="form-input" required value="${escapeHTML(item.judul)}" placeholder="Contoh: Perkemahan Sabtu Minggu Gugus Depan" />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="galeriKategoriSelect">Kategori</label>
+                <select id="galeriKategoriSelect" class="filter-select">${catOptions}</select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="galeriTipeSelect">Jenis Media</label>
+                <select id="galeriTipeSelect" class="filter-select">
+                  <option value="Foto" ${item.tipe === "Foto" ? "selected" : ""}>Foto</option>
+                  <option value="Video" ${item.tipe === "Video" ? "selected" : ""}>Video</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="galeriFileInput">${isEdit ? "Ganti File Foto (Opsional)" : "Unggah File Foto"}</label>
+              <input type="file" id="galeriFileInput" class="form-input" accept="image/*,video/*" />
+              <div class="form-hint">Pilih file foto dari perangkat atau gunakan tautan URL gambar di bawah.</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="galeriUrlInput">URL Foto / Media</label>
+              <input type="text" id="galeriUrlInput" class="form-input" value="${escapeHTML(item.mediaUrl)}" placeholder="https://..." />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="galeriKetInput">Keterangan</label>
+              <textarea id="galeriKetInput" rows="3" class="form-textarea" required placeholder="Tuliskan keterangan singkat kegiatan...">${escapeHTML(item.keterangan)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelModalFormBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Perubahan" : "Tambahkan ke Galeri"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Galeri" : "Tambah Galeri",
+          isEdit ? "Edit Dokumentasi Foto / Media" : "Tambah Foto / Media Baru",
+          "Galeri Digital Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelModalFormBtn").addEventListener("click", closeModal);
+
+        document.getElementById("galeriForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const judul = document.getElementById("galeriJudulInput").value.trim();
+          const kategori = document.getElementById("galeriKategoriSelect").value;
+          const tipe = document.getElementById("galeriTipeSelect").value;
+          const urlInput = document.getElementById("galeriUrlInput").value.trim() || "https://placehold.co/600x400/0f3d26/f6e3a1?text=Galeri+Kwarran";
+          const keterangan = document.getElementById("galeriKetInput").value.trim();
+          const fileInput = document.getElementById("galeriFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, urlInput);
+            if (isEdit) {
+              const idx = portalState.galeri.findIndex((g) => g.id === item.id);
+              if (idx !== -1) {
+                portalState.galeri[idx] = {
+                  ...portalState.galeri[idx],
+                  judul,
+                  kategori,
+                  tipe,
+                  mediaUrl: uploaded.url,
+                  keterangan
+                };
+              }
+              showToast("Dokumentasi galeri berhasil diperbarui.");
+            } else {
+              const newItem = {
+                id: "glr-" + Date.now(),
+                judul,
+                kategori,
+                tipe,
+                mediaUrl: uploaded.url,
+                keterangan
+              };
+              portalState.galeri.unshift(newItem);
+              showToast("Foto / dokumentasi baru ditambahkan ke galeri.");
+            }
+            renderGaleri();
+            closeModal();
+          } catch (err) {
+            showToast("Gagal memproses file foto.");
+          }
+        });
+      }
+
+      function deleteGaleriItem(id) {
+        const target = portalState.galeri.find((g) => g.id === id);
+        if (!target) return;
+        portalState.galeri = portalState.galeri.filter((g) => g.id !== id);
+        renderGaleri();
+        showToast("Dokumentasi \"" + target.judul + "\" telah dihapus.");
+      }
+
+      function openDokumenFormModal(editDoc = null) {
+        const isEdit = Boolean(editDoc);
+        const todayStr = new Date().toISOString().slice(0, 10);
+        const docItem = editDoc || {
+          id: "",
+          judul: "",
+          kategori: "SK",
+          tanggal: todayStr,
+          fileUrl: "#dokumen-pdf",
+          fileName: ""
+        };
+
+        const docCategories = [
+          "SK",
+          "Surat Edaran",
+          "Program Kerja",
+          "Petunjuk Teknis",
+          "Materi Kepramukaan",
+          "Laporan Kegiatan",
+          "Formulir",
+          "Dokumen Lainnya"
+        ];
+
+        const catOptions = docCategories
+          .map((c) => `<option value="${escapeHTML(c)}" ${docItem.kategori === c ? "selected" : ""}>${escapeHTML(c)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="dokumenForm">
+            <div class="form-group">
+              <label class="form-label" for="dokJudulInput">Judul Dokumen</label>
+              <input type="text" id="dokJudulInput" class="form-input" required value="${escapeHTML(docItem.judul)}" placeholder="Contoh: Surat Edaran Jambore Ranting 2026" />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="dokKategoriSelect">Kategori Dokumen</label>
+                <select id="dokKategoriSelect" class="filter-select">${catOptions}</select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="dokTanggalInput">Tanggal Dokumen</label>
+                <input type="date" id="dokTanggalInput" class="form-input" required value="${escapeHTML(docItem.tanggal)}" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="dokFileInput">${isEdit ? "Perbarui File PDF (Opsional)" : "Unggah File PDF"}</label>
+              <input type="file" id="dokFileInput" class="form-input" accept="application/pdf,.pdf" />
+              <div class="form-hint">${docItem.fileName ? "Berkas saat ini: " + escapeHTML(docItem.fileName) : "Pilih berkas berformat PDF untuk diunggah."}</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="dokUrlInput">Tautan / Referensi Berkas</label>
+              <input type="text" id="dokUrlInput" class="form-input" value="${escapeHTML(docItem.fileUrl)}" placeholder="https://... atau #dokumen-pdf" />
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelDokModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Dokumen" : "Tambah Dokumen"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Dokumen" : "Tambah Dokumen",
+          isEdit ? "Edit Arsip Dokumen PDF" : "Tambah Dokumen PDF Baru",
+          "Pusat Dokumen Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelDokModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("dokumenForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const judul = document.getElementById("dokJudulInput").value.trim();
+          const kategori = document.getElementById("dokKategoriSelect").value;
+          const tanggal = document.getElementById("dokTanggalInput").value || todayStr;
+          const urlInput = document.getElementById("dokUrlInput").value.trim() || "#dokumen-pdf";
+          const fileInput = document.getElementById("dokFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, urlInput);
+            const finalFileName = uploaded.fileName || docItem.fileName || (judul.toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".pdf");
+
+            if (isEdit) {
+              const idx = portalState.dokumen.findIndex((d) => d.id === docItem.id);
+              if (idx !== -1) {
+                portalState.dokumen[idx] = {
+                  ...portalState.dokumen[idx],
+                  judul,
+                  kategori,
+                  tanggal,
+                  fileUrl: uploaded.url,
+                  fileName: finalFileName
+                };
+              }
+              showToast("Dokumen \"" + judul + "\" berhasil diperbarui.");
+            } else {
+              const newDoc = {
+                id: "dok-" + Date.now(),
+                judul,
+                kategori,
+                tanggal,
+                fileUrl: uploaded.url,
+                fileName: finalFileName
+              };
+              portalState.dokumen.unshift(newDoc);
+              showToast("Dokumen \"" + judul + "\" berhasil ditambahkan.");
+            }
+            renderDokumen();
+            closeModal();
+          } catch (err) {
+            showToast("Gagal memproses berkas dokumen.");
+          }
+        });
+      }
+
+      function deleteDokumenItem(id) {
+        const target = portalState.dokumen.find((d) => d.id === id);
+        if (!target) return;
+        portalState.dokumen = portalState.dokumen.filter((d) => d.id !== id);
+        renderDokumen();
+        showToast("Dokumen \"" + target.judul + "\" telah dihapus.");
+      }
+
+      /**
+       * Membuka formulir tambah atau edit data pengurus pada Struktur Organisasi
+       * lengkap dengan dukungan unggah atau penggantian foto profil.
+       */
+      function openStrukturFormModal(editIdx = null) {
+        const isEdit = typeof editIdx === "number" && editIdx >= 0 && portalState.struktur[editIdx];
+        const current = isEdit
+          ? portalState.struktur[editIdx]
+          : {
+              jabatan: "",
+              nama: "",
+              bidang: "Pembinaan Anggota Muda",
+              foto: "https://placehold.co/300x300/0f3d26/f6e3a1?text=Pengurus+Kwarran"
+            };
+
+        const bidangOptions = [
+          "Pimpinan Kwarran",
+          "Pembinaan Anggota Muda",
+          "Pembinaan Anggota Dewasa",
+          "Kesekretariatan & Administrasi",
+          "Keuangan & Perlengkapan",
+          "Abdimas & Publikasi Digital",
+          "Organisasi, Sarana & Hukum"
+        ];
+
+        const selectHTML = bidangOptions
+          .map((b) => `<option value="${escapeHTML(b)}" ${current.bidang === b ? "selected" : ""}>${escapeHTML(b)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="strukturForm">
+            <div class="form-group">
+              <label class="form-label" for="strukturJabatanInput">Jabatan</label>
+              <input type="text" id="strukturJabatanInput" class="form-input" required value="${escapeHTML(current.jabatan)}" placeholder="Contoh: Andalan Urusan Penggalang" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="strukturNamaInput">Nama Lengkap Pengurus</label>
+              <input type="text" id="strukturNamaInput" class="form-input" required value="${escapeHTML(current.nama)}" placeholder="Contoh: Kak Budi Santoso, S.Pd." />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="strukturBidangSelect">Bidang / Urusan</label>
+              <select id="strukturBidangSelect" class="filter-select">${selectHTML}</select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="strukturFotoFileInput">${isEdit ? "Ganti Foto Pengurus (Opsional)" : "Unggah Foto Pengurus"}</label>
+              <input type="file" id="strukturFotoFileInput" class="form-input" accept="image/*" />
+              <div class="form-hint">Pilih file foto dari perangkat atau masukkan URL foto pada kolom di bawah.</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="strukturFotoUrlInput">URL Foto Pengurus</label>
+              <input type="text" id="strukturFotoUrlInput" class="form-input" value="${escapeHTML(current.foto)}" placeholder="https://..." />
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelStrukturModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Perubahan" : "Tambah Pengurus"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Struktur" : "Tambah Struktur",
+          isEdit ? "Edit Data Pengurus Kwarran" : "Tambah Pengurus Baru",
+          "Struktur Organisasi Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelStrukturModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("strukturForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const jabatan = document.getElementById("strukturJabatanInput").value.trim();
+          const nama = document.getElementById("strukturNamaInput").value.trim();
+          const bidang = document.getElementById("strukturBidangSelect").value;
+          const fotoUrl =
+            document.getElementById("strukturFotoUrlInput").value.trim() ||
+            "https://placehold.co/300x300/0f3d26/f6e3a1?text=Pengurus+Kwarran";
+          const fileInput = document.getElementById("strukturFotoFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, fotoUrl);
+            const updatedEntry = {
+              jabatan,
+              nama,
+              bidang,
+              foto: uploaded.url
+            };
+
+            if (isEdit) {
+              portalState.struktur[editIdx] = updatedEntry;
+              if (editIdx === 0) {
+                portalState.profil.ketuaNama = nama;
+                portalState.profil.ketuaFoto = uploaded.url;
+                renderSambutan();
+              }
+              showToast("Data pengurus \"" + nama + "\" berhasil diperbarui.");
+            } else {
+              portalState.struktur.push(updatedEntry);
+              showToast("Pengurus \"" + nama + "\" ditambahkan ke struktur organisasi.");
+            }
+
+            renderStruktur();
+            renderProfilDetail();
+            closeModal();
+          } catch (err) {
+            showToast("Gagal memproses data pengurus.");
+          }
+        });
+      }
+
+      /**
+       * Menghapus item pengurus berdasarkan indeks pada struktur organisasi
+       * dan menyinkronkan tampilan Profil Pengurus.
+       */
+      function deleteStrukturItem(idx) {
+        if (idx < 0 || idx >= portalState.struktur.length) return;
+        const removed = portalState.struktur[idx];
+        portalState.struktur.splice(idx, 1);
+        renderStruktur();
+        renderProfilDetail();
+        showToast("Pengurus \"" + removed.nama + "\" telah dihapus dari struktur.");
+      }
+
+      function triggerDownloadDokumen(docItem) {
+        if (!docItem) return;
+        const filename = docItem.fileName || (docItem.judul.toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".pdf");
+        if (docItem.fileUrl && (docItem.fileUrl.startsWith("blob:") || docItem.fileUrl.startsWith("http"))) {
+          const link = document.createElement("a");
+          link.href = docItem.fileUrl;
+          link.download = filename;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          showToast("Mengunduh berkas: " + filename);
+        } else {
+          showToast("Berkas \"" + docItem.judul + "\" (" + filename + ") siap diakses.");
+        }
+      }
+
+      function shareToWhatsApp(title) {
+        const text = encodeURIComponent(title + " — Gerakan Pramuka Kwarran Cisaga (2026–2029)");
+        window.open("https://wa.me/?text=" + text, "_blank", "noopener,noreferrer");
+      }
+
+      function shareToFacebook(title) {
+        showToast("Tautan berita \"" + title + "\" siap dibagikan ke Facebook.");
+      }
+
+      function renderAnnouncementAndStats() {
+        document.getElementById("announcementText").textContent = portalState.announcement;
+
+        const statsData = [
+          { value: portalState.stats.gudepCount, label: "Gugus Depan Terdaftar" },
+          { value: portalState.stats.anggotaCount.toLocaleString("id-ID"), label: "Anggota Pramuka" },
+          { value: portalState.stats.pembinaCount, label: "Pembina & Andalan" },
+          { value: portalState.stats.agendaCount, label: "Agenda Kerja Tahunan" }
+        ];
+
+        document.getElementById("statsGrid").innerHTML = statsData
+          .map(
+            (s) => `
+          <div class="stat-card">
+            <div class="stat-value">${escapeHTML(s.value)}</div>
+            <div class="stat-label">${escapeHTML(s.label)}</div>
+          </div>`
+          )
+          .join("");
+      }
+
+      function renderSambutan() {
+        const p = portalState.profil;
+        const html = `
+          <img src="${escapeHTML(p.ketuaFoto)}" alt="${escapeHTML(p.ketuaNama)}" class="ketua-avatar" onerror="this.src='https://placehold.co/300x300/0f3d26/f6e3a1?text=Kwarran'" />
+          <div>
+            <p class="sambutan-quote">“${escapeHTML(p.sambutan)}”</p>
+            <div class="ketua-name">${escapeHTML(p.ketuaNama)}</div>
+            <div class="ketua-role">${escapeHTML(p.ketuaJabatan)}</div>
+          </div>`;
+        document.getElementById("homeSambutanBox").innerHTML = html;
+        document.getElementById("profilSambutanBox").innerHTML = html;
+      }
+
+      function renderProfilDetail() {
+        const p = portalState.profil;
+        document.getElementById("profilSejarah").textContent = p.sejarah;
+        document.getElementById("profilVisi").textContent = p.visi;
+        document.getElementById("profilMisiList").innerHTML = p.misi.map((m) => `<li>${escapeHTML(m)}</li>`).join("");
+        document.getElementById("profilTujuanList").innerHTML = p.tujuan.map((t) => `<li>${escapeHTML(t)}</li>`).join("");
+        document.getElementById("profilBidangList").innerHTML = p.bidang
+          .map(
+            (b) => `
+          <div style="padding:0.75rem; border-radius:10px; background:var(--surface); border:1px solid var(--border);">
+            <div style="font-weight:700; color:var(--green-dark); font-size:0.92rem;">${escapeHTML(b.nama)}</div>
+            <div style="font-size:0.84rem; color:var(--text-muted); margin-top:0.2rem;">${escapeHTML(b.tugas)}</div>
+          </div>`
+          )
+          .join("");
+
+        document.getElementById("profilPengurusGrid").innerHTML = portalState.struktur
+          .map(
+            (s) => `
+          <div class="card">
+            <div class="card-body" style="align-items:center; text-align:center;">
+              <img src="${escapeHTML(s.foto)}" alt="${escapeHTML(s.nama)}" class="ketua-avatar" style="width:96px; height:96px; margin-bottom:0.8rem;" onerror="this.src='https://placehold.co/200x200/0f3d26/f6e3a1?text=Pengurus'" />
+              <span class="tag-green" style="margin-bottom:0.4rem;">${escapeHTML(s.jabatan)}</span>
+              <h3 class="card-title" style="margin-bottom:0.25rem;">${escapeHTML(s.nama)}</h3>
+              <p class="card-excerpt" style="margin-bottom:0;">${escapeHTML(s.bidang)}</p>
+            </div>
+          </div>`
+          )
+          .join("");
+      }
+
+      function renderStruktur() {
+        const badge = document.getElementById("strukturCountBadge");
+        if (badge) {
+          badge.textContent = portalState.struktur.length + " Pengurus";
+        }
+
+        const grid = document.getElementById("strukturGrid");
+        if (!portalState.struktur.length) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Belum ada data pengurus. Klik tombol "+ Tambah Pengurus" untuk menambahkan.</div>`;
+          return;
+        }
+
+        grid.innerHTML = portalState.struktur
+          .map(
+            (item, idx) => `
+          <div class="card">
+            <div class="card-body">
+              <div style="display:flex; align-items:center; gap:0.85rem; margin-bottom:0.85rem;">
+                <img
+                  src="${escapeHTML(item.foto)}"
+                  alt="${escapeHTML(item.nama)}"
+                  style="width:64px; height:64px; border-radius:50%; object-fit:cover; border:2px solid var(--gold); flex-shrink:0;"
+                  onerror="this.src='https://placehold.co/200x200/0f3d26/f6e3a1?text=Pengurus'"
+                />
+                <div>
+                  <div class="card-meta" style="margin-bottom:0.25rem;">
+                    <span class="tag-gold">#${idx + 1}</span>
+                    <span class="tag-green">${escapeHTML(item.bidang)}</span>
+                  </div>
+                  <h3 class="card-title" style="margin-bottom:0.15rem;">${escapeHTML(item.jabatan)}</h3>
+                  <p style="font-weight:700; color:var(--text-main); font-size:0.92rem; margin:0;">${escapeHTML(item.nama)}</p>
+                </div>
+              </div>
+              <div class="card-footer">
+                <div class="action-row">
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-struktur="${idx}">Edit</button>
+                  <button type="button" class="btn btn-danger btn-sm" data-delete-struktur="${idx}">Hapus</button>
+                </div>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+      }
+
+      function renderProker() {
+        const filtered = portalState.proker.filter(
+          (item) => uiState.prokerBidang === "Semua" || item.bidang === uiState.prokerBidang
+        );
+
+        const container = document.getElementById("prokerGrid");
+        if (!filtered.length) {
+          container.innerHTML = `<div class="empty-state">Belum ada program kerja untuk bidang ini.</div>`;
+          return;
+        }
+
+        container.innerHTML = filtered
+          .map(
+            (p) => `
+          <div class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-green">${escapeHTML(p.bidang)}</span>
+                <span class="tag-gold">Tahun ${escapeHTML(p.tahun)}</span>
+                <span>• ${escapeHTML(p.kode)}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(p.judul)}</h3>
+              <p class="card-excerpt">${escapeHTML(p.deskripsi)}</p>
+              <div class="card-footer">
+                <span style="font-size:0.8rem; font-weight:700; color:var(--green-dark);">Status: ${escapeHTML(p.status)}</span>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+      }
+
+      function createBeritaCardHTML(item) {
+        return `
+          <article class="card">
+            <img src="${escapeHTML(item.gambar)}" alt="${escapeHTML(item.judul)}" class="card-thumb" onerror="this.src='https://placehold.co/600x400/0f3d26/f6e3a1?text=Berita+Kwarran'" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-green">${escapeHTML(item.kategori)}</span>
+                <span>${escapeHTML(formatDateID(item.tanggal))}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(item.judul)}</h3>
+              <p class="card-excerpt">${escapeHTML(item.isi)}</p>
+              <div class="card-footer">
+                <button type="button" class="btn btn-primary btn-sm" data-read-berita="${escapeHTML(item.id)}">Baca</button>
+                <div class="share-group">
+                  <button type="button" class="share-btn" data-wa="${escapeHTML(item.judul)}">WA</button>
+                  <button type="button" class="share-btn" data-fb="${escapeHTML(item.judul)}">FB</button>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      function renderBerita() {
+        const published = portalState.berita.filter((b) => b.status === "Publikasi");
+
+        document.getElementById("homeBeritaGrid").innerHTML = published
+          .slice(0, 3)
+          .map(createBeritaCardHTML)
+          .join("");
+
+        const q = uiState.beritaQuery.trim().toLowerCase();
+        const filtered = published.filter((b) => {
+          const matchCat = uiState.beritaCategory === "Semua" || b.kategori === uiState.beritaCategory;
+          const matchQ =
+            !q ||
+            b.judul.toLowerCase().includes(q) ||
+            b.isi.toLowerCase().includes(q) ||
+            b.penulis.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        const grid = document.getElementById("beritaListGrid");
+        if (!filtered.length) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Tidak ada berita yang sesuai dengan pencarian atau kategori.</div>`;
+          return;
+        }
+        grid.innerHTML = filtered.map(createBeritaCardHTML).join("");
+      }
+
+      function renderAgenda() {
+        document.getElementById("heroAgendaList").innerHTML = portalState.agenda
+          .slice(0, 3)
+          .map(
+            (a) => `
+          <div class="hero-highlight-item" data-read-agenda="${escapeHTML(a.id)}">
+            <div class="hero-highlight-date">${escapeHTML(formatDateID(a.tanggal))} • ${escapeHTML(a.lokasi)}</div>
+            <div class="hero-highlight-name">${escapeHTML(a.judul)}</div>
+          </div>`
+          )
+          .join("");
+
+        document.getElementById("homeAgendaGrid").innerHTML = portalState.agenda
+          .slice(0, 3)
+          .map(
+            (a) => `
+          <div class="card">
+            <img src="${escapeHTML(a.poster)}" alt="${escapeHTML(a.judul)}" class="card-thumb" onerror="this.src='https://placehold.co/600x360/0f3d26/f6e3a1?text=Agenda+Kwarran'" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-gold">${escapeHTML(formatDateID(a.tanggal))}</span>
+                <span>${escapeHTML(a.lokasi)}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(a.judul)}</h3>
+              <p class="card-excerpt">${escapeHTML(a.deskripsi)}</p>
+              <div class="card-footer">
+                <button type="button" class="btn btn-soft btn-sm" data-read-agenda="${escapeHTML(a.id)}">Detail Agenda</button>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+
+        document.getElementById("agendaCardsList").innerHTML = portalState.agenda
+          .map(
+            (a) => `
+          <div class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-gold">${escapeHTML(formatDateID(a.tanggal))}</span>
+                <span class="tag-green">${escapeHTML(a.kategori)}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(a.judul)}</h3>
+              <p style="font-size:0.84rem; font-weight:600; color:var(--green-dark); margin-bottom:0.45rem;">📍 ${escapeHTML(a.lokasi)}</p>
+              <p class="card-excerpt">${escapeHTML(a.deskripsi)}</p>
+              <div class="card-footer">
+                <button type="button" class="btn btn-primary btn-sm" data-read-agenda="${escapeHTML(a.id)}">Lihat Poster &amp; Info</button>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+
+        renderCalendar();
+      }
+
+      function renderCalendar() {
+        const year = uiState.calendarYear;
+        const month = uiState.calendarMonth;
+        const firstDay = new Date(year, month, 1).getDay();
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+        const monthLabel = new Date(year, month, 1).toLocaleDateString("id-ID", { month: "long", year: "numeric" });
+
+        const eventDayMap = {};
+        portalState.agenda.forEach((a) => {
+          const dt = new Date(a.tanggal + "T00:00:00");
+          if (dt.getFullYear() === year && dt.getMonth() === month) {
+            const dayNum = dt.getDate();
+            if (!eventDayMap[dayNum]) eventDayMap[dayNum] = [];
+            eventDayMap[dayNum].push(a);
+          }
+        });
+
+        let cellsHTML = ["Min", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"]
+          .map((d) => `<div class="cal-day-name">${d}</div>`)
+          .join("");
+
+        for (let i = 0; i < firstDay; i++) {
+          cellsHTML += `<div class="cal-cell empty"></div>`;
+        }
+
+        for (let day = 1; day <= daysInMonth; day++) {
+          const events = eventDayMap[day];
+          if (events && events.length) {
+            cellsHTML += `
+              <button type="button" class="cal-cell has-event" data-cal-day="${day}" title="${escapeHTML(events[0].judul)}">
+                <span>${day}</span>
+                <span class="cal-dot"></span>
+              </button>`;
+          } else {
+            cellsHTML += `<div class="cal-cell">${day}</div>`;
+          }
+        }
+
+        document.getElementById("calendarBox").innerHTML = `
+          <div class="calendar-header">
+            <button type="button" class="btn btn-soft btn-sm" id="prevMonthBtn" aria-label="Bulan sebelumnya">‹</button>
+            <div class="calendar-month">${escapeHTML(monthLabel)}</div>
+            <button type="button" class="btn btn-soft btn-sm" id="nextMonthBtn" aria-label="Bulan berikutnya">›</button>
+          </div>
+          <div class="calendar-grid">${cellsHTML}</div>
+          <p style="font-size:0.78rem; color:var(--text-muted); margin-top:0.85rem;">
+            Tanggal bertanda emas menandakan jadwal agenda Kwarran Cisaga. Klik tanggal untuk melihat detail.
+          </p>`;
+
+        document.getElementById("prevMonthBtn").addEventListener("click", () => {
+          uiState.calendarMonth--;
+          if (uiState.calendarMonth < 0) {
+            uiState.calendarMonth = 11;
+            uiState.calendarYear--;
+          }
+          renderCalendar();
+        });
+
+        document.getElementById("nextMonthBtn").addEventListener("click", () => {
+          uiState.calendarMonth++;
+          if (uiState.calendarMonth > 11) {
+            uiState.calendarMonth = 0;
+            uiState.calendarYear++;
+          }
+          renderCalendar();
+        });
+
+        document.querySelectorAll("[data-cal-day]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const d = Number(btn.getAttribute("data-cal-day"));
+            const evList = eventDayMap[d] || [];
+            if (evList.length) {
+              const first = evList[0];
+              openModal(
+                first.kategori,
+                first.judul,
+                formatDateID(first.tanggal) + " • " + first.lokasi,
+                `<img src="${escapeHTML(first.poster)}" alt="${escapeHTML(first.judul)}" style="border-radius:12px; margin-bottom:1rem; width:100%; max-height:260px; object-fit:cover;" /><p>${escapeHTML(first.deskripsi)}</p>`
+              );
+            }
+          });
+        });
+      }
+
+      function renderGaleri() {
+        document.getElementById("homeGaleriGrid").innerHTML = portalState.galeri
+          .slice(0, 3)
+          .map(
+            (g) => `
+          <div class="card">
+            <img src="${escapeHTML(g.mediaUrl)}" alt="${escapeHTML(g.judul)}" class="card-thumb" onerror="this.src='https://placehold.co/600x400/0f3d26/f6e3a1?text=Galeri+Kwarran'" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-green">${escapeHTML(g.kategori)}</span>
+                <span class="tag-gold">${escapeHTML(g.tipe)}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(g.judul)}</h3>
+              <p class="card-excerpt">${escapeHTML(g.keterangan)}</p>
+            </div>
+          </div>`
+          )
+          .join("");
+
+        const filtered = portalState.galeri.filter(
+          (g) => uiState.galeriCategory === "Semua" || g.kategori === uiState.galeriCategory
+        );
+
+        const countBadge = document.getElementById("galeriCountBadge");
+        if (countBadge) {
+          countBadge.textContent = filtered.length + " Item";
+        }
+
+        const grid = document.getElementById("galeriGrid");
+        if (!filtered.length) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Belum ada dokumentasi pada kategori ini. Klik tombol "+ Tambah Foto / Media" untuk menambahkan.</div>`;
+          return;
+        }
+
+        grid.innerHTML = filtered
+          .map(
+            (g) => `
+          <div class="card">
+            <img src="${escapeHTML(g.mediaUrl)}" alt="${escapeHTML(g.judul)}" class="card-thumb" onerror="this.src='https://placehold.co/600x400/0f3d26/f6e3a1?text=Galeri+Kwarran'" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag-green">${escapeHTML(g.kategori)}</span>
+                <span class="tag-gold">${escapeHTML(g.tipe)}</span>
+              </div>
+              <h3 class="card-title">${escapeHTML(g.judul)}</h3>
+              <p class="card-excerpt">${escapeHTML(g.keterangan)}</p>
+              <div class="card-footer">
+                <div class="action-row">
+                  <button type="button" class="btn btn-soft btn-sm" data-open-galeri="${escapeHTML(g.id)}">Lihat</button>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-galeri="${escapeHTML(g.id)}">Edit</button>
+                  <button type="button" class="btn btn-danger btn-sm" data-delete-galeri="${escapeHTML(g.id)}">Hapus</button>
+                </div>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+      }
+
+      function renderDokumen() {
+        const q = uiState.dokumenQuery.trim().toLowerCase();
+        const filtered = portalState.dokumen.filter((d) => {
+          const matchCat = uiState.dokumenCategory === "Semua" || d.kategori === uiState.dokumenCategory;
+          const matchQ = !q || d.judul.toLowerCase().includes(q) || d.kategori.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        const docBadge = document.getElementById("dokumenCountBadge");
+        if (docBadge) {
+          docBadge.textContent = filtered.length + " Dokumen";
+        }
+
+        const tbody = document.getElementById("dokumenTableBody");
+        if (!filtered.length) {
+          tbody.innerHTML = `<tr><td colspan="4" style="text-align:center; padding:1.5rem; color:var(--text-muted);">Dokumen tidak ditemukan.</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = filtered
+          .map(
+            (d) => `
+          <tr>
+            <td>
+              <strong>${escapeHTML(d.judul)}</strong>
+              ${d.fileName ? `<div style="font-size:0.75rem; color:var(--text-muted);">Berkas: ${escapeHTML(d.fileName)}</div>` : ""}
+            </td>
+            <td><span class="tag-green">${escapeHTML(d.kategori)}</span></td>
+            <td>${escapeHTML(formatDateID(d.tanggal))}</td>
+            <td>
+              <div class="action-row">
+                <button type="button" class="btn btn-primary btn-sm" data-download-dok="${escapeHTML(d.id)}">Unduh PDF</button>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-edit-dok="${escapeHTML(d.id)}">Edit</button>
+                <button type="button" class="btn btn-danger btn-sm" data-delete-dok="${escapeHTML(d.id)}">Hapus</button>
+              </div>
+            </td>
+          </tr>`
+          )
+          .join("");
+      }
+
+      function renderGudep() {
+        const q = uiState.gudepQuery.trim().toLowerCase();
+        const filtered = portalState.gudep.filter((g) => {
+          const matchJenjang = uiState.gudepJenjang === "Semua" || g.jenjang === uiState.gudepJenjang;
+          const matchQ =
+            !q ||
+            g.noGudep.toLowerCase().includes(q) ||
+            g.pangkalan.toLowerCase().includes(q) ||
+            g.desa.toLowerCase().includes(q) ||
+            g.pembina.toLowerCase().includes(q);
+          return matchJenjang && matchQ;
+        });
+
+        const tbody = document.getElementById("gudepTableBody");
+        if (!filtered.length) {
+          tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:1.5rem; color:var(--text-muted);">Data Gugus Depan tidak ditemukan.</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = filtered
+          .map(
+            (g) => `
+          <tr>
+            <td><strong>${escapeHTML(g.noGudep)}</strong></td>
+            <td>${escapeHTML(g.pangkalan)}</td>
+            <td><span class="tag-gold">${escapeHTML(g.jenjang)}</span></td>
+            <td>${escapeHTML(g.desa)}</td>
+            <td>${escapeHTML(g.pembina)}</td>
+          </tr>`
+          )
+          .join("");
+      }
+
+      function renderKontak() {
+        document.getElementById("kontakAlamat").textContent = portalState.kontak.alamat;
+        document.getElementById("kontakEmail").textContent = portalState.kontak.email;
+        document.getElementById("kontakTelepon").textContent = portalState.kontak.telepon;
+      }
+
+      function bindEvents() {
+        document.querySelectorAll("[data-route]").forEach((btn) => {
+          btn.addEventListener("click", () => setRoute(btn.getAttribute("data-route")));
+        });
+
+        document.querySelectorAll("[data-go]").forEach((btn) => {
+          btn.addEventListener("click", () => setRoute(btn.getAttribute("data-go")));
+        });
+
+        document.getElementById("brandHomeBtn").addEventListener("click", () => setRoute("beranda"));
+
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileDrawer = document.getElementById("mobileDrawer");
+        mobileMenuBtn.addEventListener("click", () => {
+          const isOpen = mobileDrawer.classList.toggle("open");
+          mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        document.getElementById("beritaSearchInput").addEventListener("input", (e) => {
+          uiState.beritaQuery = e.target.value;
+          renderBerita();
+        });
+
+        document.querySelectorAll("#beritaCategoryTabs .pill-tab").forEach((tab) => {
+          tab.addEventListener("click", () => {
+            document.querySelectorAll("#beritaCategoryTabs .pill-tab").forEach((t) => t.classList.remove("active"));
+            tab.classList.add("active");
+            uiState.beritaCategory = tab.getAttribute("data-cat");
+            renderBerita();
+          });
+        });
+
+        document.querySelectorAll("#prokerFilterTabs .pill-tab").forEach((tab) => {
+          tab.addEventListener("click", () => {
+            document.querySelectorAll("#prokerFilterTabs .pill-tab").forEach((t) => t.classList.remove("active"));
+            tab.classList.add("active");
+            uiState.prokerBidang = tab.getAttribute("data-proker");
+            renderProker();
+          });
+        });
+
+        document.querySelectorAll("#galeriFilterTabs .pill-tab").forEach((tab) => {
+          tab.addEventListener("click", () => {
+            document.querySelectorAll("#galeriFilterTabs .pill-tab").forEach((t) => t.classList.remove("active"));
+            tab.classList.add("active");
+            uiState.galeriCategory = tab.getAttribute("data-galeri");
+            renderGaleri();
+          });
+        });
+
+        document.getElementById("dokumenSearchInput").addEventListener("input", (e) => {
+          uiState.dokumenQuery = e.target.value;
+          renderDokumen();
+        });
+
+        document.getElementById("dokumenCategorySelect").addEventListener("change", (e) => {
+          uiState.dokumenCategory = e.target.value;
+          renderDokumen();
+        });
+
+        document.getElementById("gudepSearchInput").addEventListener("input", (e) => {
+          uiState.gudepQuery = e.target.value;
+          renderGudep();
+        });
+
+        document.getElementById("gudepJenjangSelect").addEventListener("change", (e) => {
+          uiState.gudepJenjang = e.target.value;
+          renderGudep();
+        });
+
+        document.getElementById("addGaleriBtn").addEventListener("click", () => {
+          openGaleriFormModal(null);
+        });
+
+        document.getElementById("addDokumenBtn").addEventListener("click", () => {
+          openDokumenFormModal(null);
+        });
+
+        document.getElementById("addStrukturBtn").addEventListener("click", () => {
+          openStrukturFormModal(null);
+        });
+
+        document.addEventListener("click", (e) => {
+          const readBeritaId = e.target.closest("[data-read-berita]")?.getAttribute("data-read-berita");
+          if (readBeritaId) {
+            const item = portalState.berita.find((b) => b.id === readBeritaId);
+            if (item) {
+              openModal(
+                item.kategori,
+                item.judul,
+                formatDateID(item.tanggal) + " • Oleh " + item.penulis,
+                `<img src="${escapeHTML(item.gambar)}" alt="${escapeHTML(item.judul)}" style="border-radius:12px; margin-bottom:1rem; width:100%; max-height:280px; object-fit:cover;" /><p>${escapeHTML(item.isi)}</p>`
+              );
+            }
+            return;
+          }
+
+          const readAgendaId = e.target.closest("[data-read-agenda]")?.getAttribute("data-read-agenda");
+          if (readAgendaId) {
+            const item = portalState.agenda.find((a) => a.id === readAgendaId);
+            if (item) {
+              openModal(
+                item.kategori,
+                item.judul,
+                formatDateID(item.tanggal) + " • " + item.lokasi,
+                `<img src="${escapeHTML(item.poster)}" alt="${escapeHTML(item.judul)}" style="border-radius:12px; margin-bottom:1rem; width:100%; max-height:260px; object-fit:cover;" /><p>${escapeHTML(item.deskripsi)}</p>`
+              );
+            }
+            return;
+          }
+
+          const openGaleriId = e.target.closest("[data-open-galeri]")?.getAttribute("data-open-galeri");
+          if (openGaleriId) {
+            const item = portalState.galeri.find((g) => g.id === openGaleriId);
+            if (item) {
+              openModal(
+                item.kategori + " • " + item.tipe,
+                item.judul,
+                "Dokumentasi Kwarran Cisaga",
+                `<img src="${escapeHTML(item.mediaUrl)}" alt="${escapeHTML(item.judul)}" style="border-radius:12px; margin-bottom:1rem; width:100%; max-height:300px; object-fit:cover;" /><p>${escapeHTML(item.keterangan)}</p>`
+              );
+            }
+            return;
+          }
+
+          const editGaleriId = e.target.closest("[data-edit-galeri]")?.getAttribute("data-edit-galeri");
+          if (editGaleriId) {
+            const item = portalState.galeri.find((g) => g.id === editGaleriId);
+            if (item) openGaleriFormModal(item);
+            return;
+          }
+
+          const deleteGaleriId = e.target.closest("[data-delete-galeri]")?.getAttribute("data-delete-galeri");
+          if (deleteGaleriId) {
+            deleteGaleriItem(deleteGaleriId);
+            return;
+          }
+
+          const editDokId = e.target.closest("[data-edit-dok]")?.getAttribute("data-edit-dok");
+          if (editDokId) {
+            const docItem = portalState.dokumen.find((d) => d.id === editDokId);
+            if (docItem) openDokumenFormModal(docItem);
+            return;
+          }
+
+          const deleteDokId = e.target.closest("[data-delete-dok]")?.getAttribute("data-delete-dok");
+          if (deleteDokId) {
+            deleteDokumenItem(deleteDokId);
+            return;
+          }
+
+          const editStrukturIdx = e.target.closest("[data-edit-struktur]")?.getAttribute("data-edit-struktur");
+          if (editStrukturIdx !== undefined && editStrukturIdx !== null) {
+            openStrukturFormModal(Number(editStrukturIdx));
+            return;
+          }
+
+          const deleteStrukturIdx = e.target.closest("[data-delete-struktur]")?.getAttribute("data-delete-struktur");
+          if (deleteStrukturIdx !== undefined && deleteStrukturIdx !== null) {
+            deleteStrukturItem(Number(deleteStrukturIdx));
+            return;
+          }
+
+          const waTitle = e.target.closest("[data-wa]")?.getAttribute("data-wa");
+          if (waTitle) {
+            shareToWhatsApp(waTitle);
+            return;
+          }
+
+          const fbTitle = e.target.closest("[data-fb]")?.getAttribute("data-fb");
+          if (fbTitle) {
+            shareToFacebook(fbTitle);
+            return;
+          }
+
+          const docId = e.target.closest("[data-download-dok]")?.getAttribute("data-download-dok");
+          if (docId) {
+            const docItem = portalState.dokumen.find((d) => d.id === docId);
+            triggerDownloadDokumen(docItem);
+          }
+        });
+
+        document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+        document.getElementById("detailModal").addEventListener("click", (e) => {
+          if (e.target.id === "detailModal") closeModal();
+        });
+
+        document.getElementById("copyEmailBtn").addEventListener("click", () => {
+          const email = portalState.kontak.email;
+          const temp = document.createElement("textarea");
+          temp.value = email;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+            showToast("Email disalin: " + email);
+          } catch (err) {
+            showToast("Email: " + email);
+          }
+          document.body.removeChild(temp);
+        });
+
+        document.getElementById("waSekretariatBtn").addEventListener("click", () => {
+          window.open("https://wa.me/6281223456789", "_blank", "noopener,noreferrer");
+        });
+
+        document.getElementById("contactForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          showToast("Pesan Anda telah tercatat untuk Sekretariat Kwarran Cisaga.");
+          e.target.reset();
+        });
+
+        const adminNotice = () => {
+          openModal(
+            "Panel Administrator",
+            "Halaman Admin (/admin.html)",
+            "Hak Akses: Super Admin, Admin Kominfo, Editor",
+            `<p style="margin-bottom:0.85rem;">Halaman pengelolaan konten dan database terpusat tersedia pada berkas <strong>/admin.html</strong> yang dilindungi oleh autentikasi akun terverifikasi (tanpa pendaftaran publik bebas).</p>
+             <p style="font-size:0.86rem; color:var(--text-muted);">Melalui panel tersebut, pengurus dapat mengelola berita, agenda, galeri, dokumen PDF, struktur organisasi, profil, program kerja, data gugus depan, pengumuman, pengaturan situs, dan akun administrator.</p>`
+          );
+        };
+
+        document.getElementById("openAdminSimBtn").addEventListener("click", adminNotice);
+        document.getElementById("footerAdminBtn").addEventListener("click", adminNotice);
+      }
+
+      function init() {
+        renderAnnouncementAndStats();
+        renderSambutan();
+        renderProfilDetail();
+        renderStruktur();
+        renderProker();
+        renderBerita();
+        renderAgenda();
+        renderGaleri();
+        renderDokumen();
+        renderGudep();
+        renderKontak();
+        bindEvents();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

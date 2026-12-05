@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
@@ -1279,6 +1280,15 @@
             <div class="section-kicker">Tentang Organisasi</div>
             <h1 class="section-title">Profil Kwarran Cisaga (2026–2029)</h1>
           </div>
+          <div class="action-row">
+            <button type="button" class="btn btn-outline-dark btn-sm" id="editProfilBtn">Edit Profil &amp; Sambutan</button>
+            <button type="button" class="btn btn-gold btn-sm" id="addBidangBtn">+ Tambah Bidang</button>
+          </div>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola sambutan ketua, sejarah, visi-misi, tujuan, serta bidang &amp; andalan ranting Kwarran Cisaga.</span>
+          <span class="tag-green" id="bidangCountBadge">0 Bidang</span>
         </div>
 
         <div class="section-block">
@@ -1304,12 +1314,18 @@
         <div class="grid-2 section-block">
           <div class="info-panel">
             <div class="section-kicker">Sasaran Pembinaan</div>
-            <h2 class="card-title" style="font-size:1.2rem;">Tujuan Organisasi</h2>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.65rem;">
+              <h2 class="card-title" style="font-size:1.2rem; margin-bottom:0;">Tujuan Organisasi</h2>
+              <button type="button" class="btn btn-soft btn-sm" id="addTujuanBtn">+ Tujuan</button>
+            </div>
             <ul class="checklist" id="profilTujuanList"></ul>
           </div>
           <div class="info-panel">
             <div class="section-kicker">Tim Kerja Ranting</div>
-            <h2 class="card-title" style="font-size:1.2rem;">Bidang &amp; Andalan Ranting</h2>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.65rem;">
+              <h2 class="card-title" style="font-size:1.2rem; margin-bottom:0;">Bidang &amp; Andalan Ranting</h2>
+              <button type="button" class="btn btn-soft btn-sm" id="addBidangPanelBtn">+ Bidang</button>
+            </div>
             <div id="profilBidangList" style="display:flex; flex-direction:column; gap:0.75rem;"></div>
           </div>
         </div>
@@ -1320,7 +1336,10 @@
               <div class="section-kicker">Kepengurusan Masa Bakti 2026–2029</div>
               <h2 class="section-title">Profil Pengurus</h2>
             </div>
-            <button type="button" class="btn btn-soft btn-sm" data-go="struktur">Lihat Bagan Struktur</button>
+            <div class="action-row">
+              <button type="button" class="btn btn-gold btn-sm" id="addPengurusProfilBtn">+ Tambah Pengurus</button>
+              <button type="button" class="btn btn-soft btn-sm" data-go="struktur">Lihat Bagan Struktur</button>
+            </div>
           </div>
           <div class="grid-3" id="profilPengurusGrid"></div>
         </div>
@@ -1358,7 +1377,14 @@
             <div class="section-kicker">Rencana Strategis &amp; Tahunan</div>
             <h1 class="section-title">Program Kerja Masa Bakti 2026–2029</h1>
           </div>
+          <button type="button" class="btn btn-gold" id="addProkerBtn">+ Tambah Program Kerja</button>
         </div>
+
+        <div class="manage-banner">
+          <span>Kelola rencana program kerja ranting: tambah program baru, edit detail/status, atau hapus program kerja.</span>
+          <span class="tag-green" id="prokerCountBadge">0 Program</span>
+        </div>
+
         <div class="toolbar">
           <div class="pill-tabs" id="prokerFilterTabs">
             <button type="button" class="pill-tab active" data-proker="Semua">Semua Bidang</button>
@@ -1381,6 +1407,12 @@
             <div class="section-kicker">Publikasi Resmi</div>
             <h1 class="section-title">Berita &amp; Warta Pramuka Cisaga</h1>
           </div>
+          <button type="button" class="btn btn-gold" id="addBeritaBtn">+ Tambah Berita</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola berita dan publikasi ranting: tambah berita baru, unggah/ganti foto, edit konten/status, atau hapus berita.</span>
+          <span class="tag-green" id="beritaCountBadge">0 Berita</span>
         </div>
 
         <div class="toolbar">
@@ -1408,6 +1440,12 @@
             <div class="section-kicker">Jadwal &amp; Pelaksanaan</div>
             <h1 class="section-title">Agenda Kegiatan Kwarran Cisaga</h1>
           </div>
+          <button type="button" class="btn btn-gold" id="addAgendaBtn">+ Tambah Agenda</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola jadwal kegiatan dan kalender ranting: tambah agenda, unggah/ganti poster, edit jadwal/lokasi, atau hapus agenda.</span>
+          <span class="tag-green" id="agendaCountBadge">0 Agenda</span>
         </div>
 
         <div class="grid-2" style="align-items:start;">
@@ -1509,6 +1547,12 @@
             <div class="section-kicker">Satuan Pembinaan</div>
             <h1 class="section-title">Data Gugus Depan Wilayah Cisaga</h1>
           </div>
+          <button type="button" class="btn btn-gold" id="addGudepBtn">+ Tambah Gugus Depan</button>
+        </div>
+
+        <div class="manage-banner">
+          <span>Kelola data gugus depan dan pembina pangkalan: tambah gugus depan baru, edit data, atau hapus data gugus depan.</span>
+          <span class="tag-green" id="gudepCountBadge">0 Gudep</span>
         </div>
 
         <div class="toolbar">
@@ -1818,12 +1862,12 @@
           { id: "dok-5", judul: "Formulir Registrasi & Pembaruan Data Gugus Depan", kategori: "Formulir", tanggal: "2026-12-01", fileUrl: "#dokumen-form-gudep" }
         ],
         gudep: [
-          { noGudep: "01.001 – 01.002", pangkalan: "SDN 1 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Sutisna, S.Pd." },
-          { noGudep: "01.003 – 01.004", pangkalan: "SDN 2 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Yeti Nurhayati, S.Pd." },
-          { noGudep: "01.005 – 01.006", pangkalan: "SMPN 1 Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Cisaga", pembina: "Kak Ujang Hidayat, S.Pd." },
-          { noGudep: "01.007 – 01.008", pangkalan: "MTs Negeri Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Karyamulya", pembina: "Kak Siti Aminah, S.Ag." },
-          { noGudep: "01.009 – 01.010", pangkalan: "SMAN 1 Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Cisaga", pembina: "Kak Hendriawan, M.Pd." },
-          { noGudep: "01.011 – 01.012", pangkalan: "SMK Ma'arif Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Bangbayang", pembina: "Kak Toni Kusuma, S.Kom." }
+          { id: "gdp-1", noGudep: "01.001 – 01.002", pangkalan: "SDN 1 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Sutisna, S.Pd." },
+          { id: "gdp-2", noGudep: "01.003 – 01.004", pangkalan: "SDN 2 Cisaga", jenjang: "Siaga (SD/MI)", desa: "Cisaga", pembina: "Kak Yeti Nurhayati, S.Pd." },
+          { id: "gdp-3", noGudep: "01.005 – 01.006", pangkalan: "SMPN 1 Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Cisaga", pembina: "Kak Ujang Hidayat, S.Pd." },
+          { id: "gdp-4", noGudep: "01.007 – 01.008", pangkalan: "MTs Negeri Cisaga", jenjang: "Penggalang (SMP/MTs)", desa: "Karyamulya", pembina: "Kak Siti Aminah, S.Ag." },
+          { id: "gdp-5", noGudep: "01.009 – 01.010", pangkalan: "SMAN 1 Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Cisaga", pembina: "Kak Hendriawan, M.Pd." },
+          { id: "gdp-6", noGudep: "01.011 – 01.012", pangkalan: "SMK Ma'arif Cisaga", jenjang: "Penegak (SMA/SMK/MA)", desa: "Bangbayang", pembina: "Kak Toni Kusuma, S.Kom." }
         ],
         kontak: {
           alamat: "Jl. Raya Cisaga No. 128, Kecamatan Cisaga, Kabupaten Ciamis, Jawa Barat 46386",
@@ -2293,21 +2337,721 @@
         showToast("Pengurus \"" + removed.nama + "\" telah dihapus dari struktur.");
       }
 
+      /**
+       * Mengelola tambah/edit Profil Kwarran (Sambutan Ketua, Sejarah, Visi, Misi).
+       */
+      function openProfilFormModal() {
+        const p = portalState.profil;
+        const bodyHTML = `
+          <form id="profilForm">
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="profilKetuaNamaInput">Nama Ketua Kwarran</label>
+                <input type="text" id="profilKetuaNamaInput" class="form-input" required value="${escapeHTML(p.ketuaNama)}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="profilKetuaJabatanInput">Jabatan</label>
+                <input type="text" id="profilKetuaJabatanInput" class="form-input" required value="${escapeHTML(p.ketuaJabatan)}" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilFotoFileInput">Ganti Foto Ketua Kwarran (Opsional)</label>
+              <input type="file" id="profilFotoFileInput" class="form-input" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilFotoUrlInput">URL Foto Ketua Kwarran</label>
+              <input type="text" id="profilFotoUrlInput" class="form-input" value="${escapeHTML(p.ketuaFoto)}" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilSambutanInput">Sambutan Ketua Kwarran</label>
+              <textarea id="profilSambutanInput" rows="3" class="form-textarea" required>${escapeHTML(p.sambutan)}</textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilSejarahInput">Sejarah Kwarran Cisaga</label>
+              <textarea id="profilSejarahInput" rows="3" class="form-textarea" required>${escapeHTML(p.sejarah)}</textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilVisiInput">Visi</label>
+              <textarea id="profilVisiInput" rows="2" class="form-textarea" required>${escapeHTML(p.visi)}</textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profilMisiInput">Misi (Pisahkan per baris)</label>
+              <textarea id="profilMisiInput" rows="4" class="form-textarea" required>${escapeHTML(p.misi.join("\n"))}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelProfilModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">Simpan Profil</button>
+            </div>
+          </form>`;
+
+        openModal(
+          "Edit Profil",
+          "Edit Profil & Sambutan Ketua Kwarran",
+          "Profil Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelProfilModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("profilForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const ketuaNama = document.getElementById("profilKetuaNamaInput").value.trim();
+          const ketuaJabatan = document.getElementById("profilKetuaJabatanInput").value.trim();
+          const fotoUrl = document.getElementById("profilFotoUrlInput").value.trim() || p.ketuaFoto;
+          const sambutan = document.getElementById("profilSambutanInput").value.trim();
+          const sejarah = document.getElementById("profilSejarahInput").value.trim();
+          const visi = document.getElementById("profilVisiInput").value.trim();
+          const misiLines = document
+            .getElementById("profilMisiInput")
+            .value.split("\n")
+            .map((line) => line.trim())
+            .filter(Boolean);
+          const fileInput = document.getElementById("profilFotoFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, fotoUrl);
+            portalState.profil.ketuaNama = ketuaNama;
+            portalState.profil.ketuaJabatan = ketuaJabatan;
+            portalState.profil.ketuaFoto = uploaded.url;
+            portalState.profil.sambutan = sambutan;
+            portalState.profil.sejarah = sejarah;
+            portalState.profil.visi = visi;
+            if (misiLines.length) {
+              portalState.profil.misi = misiLines;
+            }
+            if (portalState.struktur.length > 0) {
+              portalState.struktur[0].nama = ketuaNama;
+              portalState.struktur[0].foto = uploaded.url;
+            }
+            renderSambutan();
+            renderProfilDetail();
+            renderStruktur();
+            closeModal();
+            showToast("Profil Kwarran berhasil diperbarui.");
+          } catch (err) {
+            showToast("Gagal memperbarui profil Kwarran.");
+          }
+        });
+      }
+
+      /**
+       * Membuka formulir tambah atau edit Bidang & Andalan Ranting pada Profil.
+       */
+      function openBidangFormModal(editIdx = null) {
+        const isEdit = typeof editIdx === "number" && editIdx >= 0 && portalState.profil.bidang[editIdx];
+        const current = isEdit ? portalState.profil.bidang[editIdx] : { nama: "", tugas: "" };
+
+        const bodyHTML = `
+          <form id="bidangForm">
+            <div class="form-group">
+              <label class="form-label" for="bidangNamaInput">Nama Bidang / Urusan</label>
+              <input type="text" id="bidangNamaInput" class="form-input" required value="${escapeHTML(current.nama)}" placeholder="Contoh: Bidang Saka & Gugus Depan" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bidangTugasInput">Uraian Tugas &amp; Andalan</label>
+              <textarea id="bidangTugasInput" rows="3" class="form-textarea" required placeholder="Tuliskan tugas pokok bidang...">${escapeHTML(current.tugas)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelBidangModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Bidang" : "Tambah Bidang"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Bidang" : "Tambah Bidang",
+          isEdit ? "Edit Bidang & Andalan Ranting" : "Tambah Bidang Baru",
+          "Profil Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelBidangModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("bidangForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const nama = document.getElementById("bidangNamaInput").value.trim();
+          const tugas = document.getElementById("bidangTugasInput").value.trim();
+          if (isEdit) {
+            portalState.profil.bidang[editIdx] = { nama, tugas };
+            showToast("Bidang \"" + nama + "\" berhasil diperbarui.");
+          } else {
+            portalState.profil.bidang.push({ nama, tugas });
+            showToast("Bidang \"" + nama + "\" berhasil ditambahkan.");
+          }
+          renderProfilDetail();
+          closeModal();
+        });
+      }
+
+      function deleteBidangItem(idx) {
+        if (idx < 0 || idx >= portalState.profil.bidang.length) return;
+        const removed = portalState.profil.bidang[idx];
+        portalState.profil.bidang.splice(idx, 1);
+        renderProfilDetail();
+        showToast("Bidang \"" + removed.nama + "\" telah dihapus.");
+      }
+
+      function openTujuanFormModal(editIdx = null) {
+        const isEdit = typeof editIdx === "number" && editIdx >= 0 && portalState.profil.tujuan[editIdx] !== undefined;
+        const currentText = isEdit ? portalState.profil.tujuan[editIdx] : "";
+
+        const bodyHTML = `
+          <form id="tujuanForm">
+            <div class="form-group">
+              <label class="form-label" for="tujuanTextInput">Poin Tujuan Organisasi</label>
+              <textarea id="tujuanTextInput" rows="3" class="form-textarea" required placeholder="Tuliskan tujuan organisasi...">${escapeHTML(currentText)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelTujuanModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Tujuan" : "Tambah Tujuan"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Tujuan" : "Tambah Tujuan",
+          isEdit ? "Edit Tujuan Organisasi" : "Tambah Tujuan Organisasi",
+          "Profil Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelTujuanModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("tujuanForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const val = document.getElementById("tujuanTextInput").value.trim();
+          if (!val) return;
+          if (isEdit) {
+            portalState.profil.tujuan[editIdx] = val;
+            showToast("Tujuan organisasi berhasil diperbarui.");
+          } else {
+            portalState.profil.tujuan.push(val);
+            showToast("Tujuan organisasi berhasil ditambahkan.");
+          }
+          renderProfilDetail();
+          closeModal();
+        });
+      }
+
+      function deleteTujuanItem(idx) {
+        if (idx < 0 || idx >= portalState.profil.tujuan.length) return;
+        portalState.profil.tujuan.splice(idx, 1);
+        renderProfilDetail();
+        showToast("Poin tujuan organisasi telah dihapus.");
+      }
+
+      /**
+       * Membuka formulir tambah atau edit Program Kerja.
+       */
+      function openProkerFormModal(editIdx = null) {
+        const isEdit = typeof editIdx === "number" && editIdx >= 0 && portalState.proker[editIdx];
+        const item = isEdit
+          ? portalState.proker[editIdx]
+          : {
+              kode: "PRK-26-0" + (portalState.proker.length + 1),
+              judul: "",
+              bidang: "Binamuda",
+              tahun: "2026",
+              status: "Terjadwal",
+              deskripsi: ""
+            };
+
+        const bidangs = ["Binamuda", "Binawasa", "Orgakum", "Abdimas & Humas", "Keuangan"];
+        const statuses = ["Perencanaan", "Terjadwal", "Berjalan", "Selesai"];
+
+        const bidangOpts = bidangs
+          .map((b) => `<option value="${escapeHTML(b)}" ${item.bidang === b ? "selected" : ""}>${escapeHTML(b)}</option>`)
+          .join("");
+        const statusOpts = statuses
+          .map((s) => `<option value="${escapeHTML(s)}" ${item.status === s ? "selected" : ""}>${escapeHTML(s)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="prokerForm">
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="prokerKodeInput">Kode Program</label>
+                <input type="text" id="prokerKodeInput" class="form-input" required value="${escapeHTML(item.kode)}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="prokerTahunInput">Tahun Pelaksanaan</label>
+                <input type="text" id="prokerTahunInput" class="form-input" required value="${escapeHTML(item.tahun)}" placeholder="Contoh: 2026 atau 2026–2029" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="prokerJudulInput">Judul Program Kerja</label>
+              <input type="text" id="prokerJudulInput" class="form-input" required value="${escapeHTML(item.judul)}" placeholder="Contoh: Pesta Siaga Kwarran Cisaga" />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="prokerBidangSelect">Bidang</label>
+                <select id="prokerBidangSelect" class="filter-select">${bidangOpts}</select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="prokerStatusSelect">Status</label>
+                <select id="prokerStatusSelect" class="filter-select">${statusOpts}</select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="prokerDeskripsiInput">Deskripsi Program</label>
+              <textarea id="prokerDeskripsiInput" rows="3" class="form-textarea" required placeholder="Jelaskan sasaran dan pelaksanaan program...">${escapeHTML(item.deskripsi)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelProkerModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Perubahan" : "Tambah Program"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Program Kerja" : "Tambah Program Kerja",
+          isEdit ? "Edit Program Kerja" : "Tambah Program Kerja Baru",
+          "Program Kerja Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelProkerModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("prokerForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const updated = {
+            kode: document.getElementById("prokerKodeInput").value.trim(),
+            tahun: document.getElementById("prokerTahunInput").value.trim(),
+            judul: document.getElementById("prokerJudulInput").value.trim(),
+            bidang: document.getElementById("prokerBidangSelect").value,
+            status: document.getElementById("prokerStatusSelect").value,
+            deskripsi: document.getElementById("prokerDeskripsiInput").value.trim()
+          };
+          if (isEdit) {
+            portalState.proker[editIdx] = updated;
+            showToast("Program kerja \"" + updated.judul + "\" berhasil diperbarui.");
+          } else {
+            portalState.proker.unshift(updated);
+            showToast("Program kerja \"" + updated.judul + "\" berhasil ditambahkan.");
+          }
+          renderProker();
+          closeModal();
+        });
+      }
+
+      function deleteProkerItem(idx) {
+        if (idx < 0 || idx >= portalState.proker.length) return;
+        const removed = portalState.proker[idx];
+        portalState.proker.splice(idx, 1);
+        renderProker();
+        showToast("Program kerja \"" + removed.judul + "\" telah dihapus.");
+      }
+
+      /**
+       * Membuka formulir tambah atau edit Berita dengan dukungan unggah/penggantian foto.
+       */
+      function openBeritaFormModal(editItem = null) {
+        const isEdit = Boolean(editItem);
+        const todayStr = new Date().toISOString().slice(0, 10);
+        const item = editItem || {
+          id: "",
+          judul: "",
+          kategori: "Kegiatan Ranting",
+          tanggal: todayStr,
+          penulis: "Tim Kominfo Kwarran Cisaga",
+          status: "Publikasi",
+          gambar: "https://placehold.co/600x400/0f3d26/f6e3a1?text=Berita+Kwarran+Cisaga",
+          isi: ""
+        };
+
+        const cats = ["Kegiatan Ranting", "Gugus Depan", "Diklat & Kursus", "Pengumuman"];
+        const catOpts = cats
+          .map((c) => `<option value="${escapeHTML(c)}" ${item.kategori === c ? "selected" : ""}>${escapeHTML(c)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="beritaForm">
+            <div class="form-group">
+              <label class="form-label" for="beritaJudulInput">Judul Berita</label>
+              <input type="text" id="beritaJudulInput" class="form-input" required value="${escapeHTML(item.judul)}" placeholder="Masukkan judul berita..." />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="beritaKategoriSelect">Kategori</label>
+                <select id="beritaKategoriSelect" class="filter-select">${catOpts}</select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="beritaTanggalInput">Tanggal</label>
+                <input type="date" id="beritaTanggalInput" class="form-input" required value="${escapeHTML(item.tanggal)}" />
+              </div>
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="beritaPenulisInput">Penulis</label>
+                <input type="text" id="beritaPenulisInput" class="form-input" required value="${escapeHTML(item.penulis)}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="beritaStatusSelect">Status Publikasi</label>
+                <select id="beritaStatusSelect" class="filter-select">
+                  <option value="Publikasi" ${item.status === "Publikasi" ? "selected" : ""}>Publikasi</option>
+                  <option value="Draft" ${item.status === "Draft" ? "selected" : ""}>Draft</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="beritaFotoFileInput">${isEdit ? "Ganti Foto Berita (Opsional)" : "Unggah Foto Berita"}</label>
+              <input type="file" id="beritaFotoFileInput" class="form-input" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="beritaFotoUrlInput">URL Foto Berita</label>
+              <input type="text" id="beritaFotoUrlInput" class="form-input" value="${escapeHTML(item.gambar)}" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="beritaIsiInput">Isi Berita</label>
+              <textarea id="beritaIsiInput" rows="4" class="form-textarea" required placeholder="Tuliskan isi berita lengkap...">${escapeHTML(item.isi)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelBeritaModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Berita" : "Publikasikan Berita"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Berita" : "Tambah Berita",
+          isEdit ? "Edit Berita Kwarran" : "Tambah Berita Baru",
+          "Sistem Berita Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelBeritaModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("beritaForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const judul = document.getElementById("beritaJudulInput").value.trim();
+          const kategori = document.getElementById("beritaKategoriSelect").value;
+          const tanggal = document.getElementById("beritaTanggalInput").value || todayStr;
+          const penulis = document.getElementById("beritaPenulisInput").value.trim() || "Tim Kominfo Kwarran Cisaga";
+          const status = document.getElementById("beritaStatusSelect").value;
+          const gambarUrl =
+            document.getElementById("beritaFotoUrlInput").value.trim() ||
+            "https://placehold.co/600x400/0f3d26/f6e3a1?text=Berita+Kwarran+Cisaga";
+          const isi = document.getElementById("beritaIsiInput").value.trim();
+          const fileInput = document.getElementById("beritaFotoFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, gambarUrl);
+            if (isEdit) {
+              const idx = portalState.berita.findIndex((b) => b.id === item.id);
+              if (idx !== -1) {
+                portalState.berita[idx] = {
+                  ...portalState.berita[idx],
+                  judul,
+                  kategori,
+                  tanggal,
+                  penulis,
+                  status,
+                  gambar: uploaded.url,
+                  isi
+                };
+              }
+              showToast("Berita \"" + judul + "\" berhasil diperbarui.");
+            } else {
+              portalState.berita.unshift({
+                id: "brt-" + Date.now(),
+                judul,
+                kategori,
+                tanggal,
+                penulis,
+                status,
+                gambar: uploaded.url,
+                isi
+              });
+              showToast("Berita \"" + judul + "\" berhasil ditambahkan.");
+            }
+            renderBerita();
+            closeModal();
+          } catch (err) {
+            showToast("Gagal memproses berita.");
+          }
+        });
+      }
+
+      function deleteBeritaItem(id) {
+        const target = portalState.berita.find((b) => b.id === id);
+        if (!target) return;
+        portalState.berita = portalState.berita.filter((b) => b.id !== id);
+        renderBerita();
+        showToast("Berita \"" + target.judul + "\" telah dihapus.");
+      }
+
+      /**
+       * Membuka formulir tambah atau edit Agenda dengan dukungan unggah/penggantian poster.
+       */
+      function openAgendaFormModal(editItem = null) {
+        const isEdit = Boolean(editItem);
+        const todayStr = new Date().toISOString().slice(0, 10);
+        const item = editItem || {
+          id: "",
+          judul: "",
+          tanggal: todayStr,
+          lokasi: "Kecamatan Cisaga",
+          kategori: "Rapat & Koordinasi",
+          poster: "https://placehold.co/600x360/0f3d26/f6e3a1?text=Agenda+Kwarran+Cisaga",
+          deskripsi: ""
+        };
+
+        const bodyHTML = `
+          <form id="agendaForm">
+            <div class="form-group">
+              <label class="form-label" for="agendaJudulInput">Nama Kegiatan / Agenda</label>
+              <input type="text" id="agendaJudulInput" class="form-input" required value="${escapeHTML(item.judul)}" placeholder="Contoh: Gladian Pimpinan Regu Cisaga" />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="agendaTanggalInput">Tanggal Kegiatan</label>
+                <input type="date" id="agendaTanggalInput" class="form-input" required value="${escapeHTML(item.tanggal)}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="agendaKategoriInput">Kategori Agenda</label>
+                <input type="text" id="agendaKategoriInput" class="form-input" required value="${escapeHTML(item.kategori)}" placeholder="Contoh: Perkemahan / Rapat" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="agendaLokasiInput">Lokasi Kegiatan</label>
+              <input type="text" id="agendaLokasiInput" class="form-input" required value="${escapeHTML(item.lokasi)}" placeholder="Contoh: Bumi Perkemahan Cisaga" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="agendaPosterFileInput">${isEdit ? "Ganti Poster Kegiatan (Opsional)" : "Unggah Poster Kegiatan"}</label>
+              <input type="file" id="agendaPosterFileInput" class="form-input" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="agendaPosterUrlInput">URL Poster Kegiatan</label>
+              <input type="text" id="agendaPosterUrlInput" class="form-input" value="${escapeHTML(item.poster)}" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="agendaDeskripsiInput">Deskripsi Kegiatan</label>
+              <textarea id="agendaDeskripsiInput" rows="3" class="form-textarea" required placeholder="Tuliskan informasi teknis kegiatan...">${escapeHTML(item.deskripsi)}</textarea>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelAgendaModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Agenda" : "Tambah Agenda"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Agenda" : "Tambah Agenda",
+          isEdit ? "Edit Agenda Kegiatan" : "Tambah Agenda Kegiatan Baru",
+          "Sistem Agenda Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelAgendaModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("agendaForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const judul = document.getElementById("agendaJudulInput").value.trim();
+          const tanggal = document.getElementById("agendaTanggalInput").value || todayStr;
+          const kategori = document.getElementById("agendaKategoriInput").value.trim() || "Kegiatan Ranting";
+          const lokasi = document.getElementById("agendaLokasiInput").value.trim();
+          const posterUrl =
+            document.getElementById("agendaPosterUrlInput").value.trim() ||
+            "https://placehold.co/600x360/0f3d26/f6e3a1?text=Agenda+Kwarran+Cisaga";
+          const deskripsi = document.getElementById("agendaDeskripsiInput").value.trim();
+          const fileInput = document.getElementById("agendaPosterFileInput");
+
+          try {
+            const uploaded = await readUploadedFile(fileInput, posterUrl);
+            if (isEdit) {
+              const idx = portalState.agenda.findIndex((a) => a.id === item.id);
+              if (idx !== -1) {
+                portalState.agenda[idx] = {
+                  ...portalState.agenda[idx],
+                  judul,
+                  tanggal,
+                  kategori,
+                  lokasi,
+                  poster: uploaded.url,
+                  deskripsi
+                };
+              }
+              showToast("Agenda \"" + judul + "\" berhasil diperbarui.");
+            } else {
+              portalState.agenda.unshift({
+                id: "agd-" + Date.now(),
+                judul,
+                tanggal,
+                kategori,
+                lokasi,
+                poster: uploaded.url,
+                deskripsi
+              });
+              showToast("Agenda \"" + judul + "\" berhasil ditambahkan.");
+            }
+            renderAgenda();
+            closeModal();
+          } catch (err) {
+            showToast("Gagal memproses agenda.");
+          }
+        });
+      }
+
+      function deleteAgendaItem(id) {
+        const target = portalState.agenda.find((a) => a.id === id);
+        if (!target) return;
+        portalState.agenda = portalState.agenda.filter((a) => a.id !== id);
+        renderAgenda();
+        showToast("Agenda \"" + target.judul + "\" telah dihapus.");
+      }
+
+      /**
+       * Membuka formulir tambah atau edit Data Gugus Depan.
+       */
+      function openGudepFormModal(editItem = null) {
+        const isEdit = Boolean(editItem);
+        const item = editItem || {
+          id: "",
+          noGudep: "",
+          pangkalan: "",
+          jenjang: "Siaga (SD/MI)",
+          desa: "",
+          pembina: ""
+        };
+
+        const jenjangs = [
+          "Siaga (SD/MI)",
+          "Penggalang (SMP/MTs)",
+          "Penegak (SMA/SMK/MA)",
+          "Pangkalan Lengkap"
+        ];
+        const jenjangOpts = jenjangs
+          .map((j) => `<option value="${escapeHTML(j)}" ${item.jenjang === j ? "selected" : ""}>${escapeHTML(j)}</option>`)
+          .join("");
+
+        const bodyHTML = `
+          <form id="gudepForm">
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="gudepNoInput">Nomor Gugus Depan</label>
+                <input type="text" id="gudepNoInput" class="form-input" required value="${escapeHTML(item.noGudep)}" placeholder="Contoh: 01.013 – 01.014" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gudepJenjangSelectForm">Golongan / Jenjang</label>
+                <select id="gudepJenjangSelectForm" class="filter-select">${jenjangOpts}</select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="gudepPangkalanInput">Nama Pangkalan / Satuan</label>
+              <input type="text" id="gudepPangkalanInput" class="form-input" required value="${escapeHTML(item.pangkalan)}" placeholder="Contoh: SDN 3 Cisaga" />
+            </div>
+            <div class="grid-2" style="gap:0.75rem;">
+              <div class="form-group">
+                <label class="form-label" for="gudepDesaInput">Desa / Wilayah</label>
+                <input type="text" id="gudepDesaInput" class="form-input" required value="${escapeHTML(item.desa)}" placeholder="Contoh: Cisaga" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gudepPembinaInput">Nama Pembina</label>
+                <input type="text" id="gudepPembinaInput" class="form-input" required value="${escapeHTML(item.pembina)}" placeholder="Contoh: Kak Nana Suryana, S.Pd." />
+              </div>
+            </div>
+            <div class="action-row" style="justify-content:flex-end; margin-top:1rem;">
+              <button type="button" class="btn btn-outline-dark btn-sm" id="cancelGudepModalBtn">Batal</button>
+              <button type="submit" class="btn btn-gold btn-sm">${isEdit ? "Simpan Gugus Depan" : "Tambah Gugus Depan"}</button>
+            </div>
+          </form>`;
+
+        openModal(
+          isEdit ? "Edit Gugus Depan" : "Tambah Gugus Depan",
+          isEdit ? "Edit Data Gugus Depan" : "Tambah Gugus Depan Baru",
+          "Data Gugus Depan Kwarran Cisaga (2026–2029)",
+          bodyHTML
+        );
+
+        document.getElementById("cancelGudepModalBtn").addEventListener("click", closeModal);
+
+        document.getElementById("gudepForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const payload = {
+            noGudep: document.getElementById("gudepNoInput").value.trim(),
+            jenjang: document.getElementById("gudepJenjangSelectForm").value,
+            pangkalan: document.getElementById("gudepPangkalanInput").value.trim(),
+            desa: document.getElementById("gudepDesaInput").value.trim(),
+            pembina: document.getElementById("gudepPembinaInput").value.trim()
+          };
+
+          if (isEdit) {
+            const idx = portalState.gudep.findIndex((g) => g.id === item.id);
+            if (idx !== -1) {
+              portalState.gudep[idx] = { ...portalState.gudep[idx], ...payload };
+            }
+            showToast("Gugus Depan \"" + payload.pangkalan + "\" berhasil diperbarui.");
+          } else {
+            portalState.gudep.unshift({ id: "gdp-" + Date.now(), ...payload });
+            showToast("Gugus Depan \"" + payload.pangkalan + "\" berhasil ditambahkan.");
+          }
+          renderGudep();
+          closeModal();
+        });
+      }
+
+      function deleteGudepItem(id) {
+        const target = portalState.gudep.find((g) => g.id === id);
+        if (!target) return;
+        portalState.gudep = portalState.gudep.filter((g) => g.id !== id);
+        renderGudep();
+        showToast("Gugus Depan \"" + target.pangkalan + "\" telah dihapus.");
+      }
+
+      /**
+       * Merender kartu Struktur Organisasi lengkap dengan tombol Edit dan Hapus.
+       */
+      function renderStruktur() {
+        const badge = document.getElementById("strukturCountBadge");
+        if (badge) {
+          badge.textContent = portalState.struktur.length + " Pengurus";
+        }
+
+        const grid = document.getElementById("strukturGrid");
+        if (!grid) return;
+
+        if (!portalState.struktur.length) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Belum ada data pengurus pada struktur organisasi. Klik "+ Tambah Pengurus" untuk menambahkan.</div>`;
+          return;
+        }
+
+        grid.innerHTML = portalState.struktur
+          .map(
+            (s, idx) => `
+          <div class="card">
+            <div class="card-body" style="align-items:center; text-align:center;">
+              <img src="${escapeHTML(s.foto)}" alt="${escapeHTML(s.nama)}" class="ketua-avatar" style="width:104px; height:104px; margin-bottom:0.85rem;" onerror="this.src='https://placehold.co/300x300/0f3d26/f6e3a1?text=Pengurus'" />
+              <span class="tag-green" style="margin-bottom:0.45rem;">${escapeHTML(s.jabatan)}</span>
+              <h3 class="card-title" style="margin-bottom:0.25rem;">${escapeHTML(s.nama)}</h3>
+              <p class="card-excerpt" style="margin-bottom:0.85rem;">${escapeHTML(s.bidang)}</p>
+              <div class="action-row" style="justify-content:center;">
+                <button type="button" class="btn btn-outline-dark btn-sm" data-edit-struktur="${idx}">Edit</button>
+                <button type="button" class="btn btn-danger btn-sm" data-delete-struktur="${idx}">Hapus</button>
+              </div>
+            </div>
+          </div>`
+          )
+          .join("");
+      }
+
+      /**
+       * Memicu unduhan berkas dokumen PDF atau menampilkan informasi berkas.
+       */
       function triggerDownloadDokumen(docItem) {
         if (!docItem) return;
-        const filename = docItem.fileName || (docItem.judul.toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".pdf");
-        if (docItem.fileUrl && (docItem.fileUrl.startsWith("blob:") || docItem.fileUrl.startsWith("http"))) {
+        if (docItem.fileUrl && (docItem.fileUrl.startsWith("blob:") || docItem.fileUrl.startsWith("http://") || docItem.fileUrl.startsWith("https://"))) {
           const link = document.createElement("a");
           link.href = docItem.fileUrl;
-          link.download = filename;
+          link.download = docItem.fileName || (docItem.judul + ".pdf");
           link.target = "_blank";
           link.rel = "noopener noreferrer";
           document.body.appendChild(link);
           link.click();
           document.body.removeChild(link);
-          showToast("Mengunduh berkas: " + filename);
+          showToast("Mengunduh dokumen: " + docItem.judul);
         } else {
-          showToast("Berkas \"" + docItem.judul + "\" (" + filename + ") siap diakses.");
+          openModal(
+            docItem.kategori,
+            docItem.judul,
+            "Tanggal: " + formatDateID(docItem.tanggal),
+            `<p style="margin-bottom:0.75rem;">Berkas resmi <strong>${escapeHTML(docItem.judul)}</strong> siap diakses melalui arsip Kwarran Cisaga.</p>
+             <p style="font-size:0.85rem; color:var(--text-muted);">Nama berkas: ${escapeHTML(docItem.fileName || "dokumen-kwarran-cisaga.pdf")}. Anda juga dapat mengunggah berkas PDF baru melalui tombol <strong>Edit</strong> pada baris dokumen ini.</p>`
+          );
         }
       }
 
@@ -2356,73 +3100,52 @@
 
       function renderProfilDetail() {
         const p = portalState.profil;
+        const bidangBadge = document.getElementById("bidangCountBadge");
+        if (bidangBadge) {
+          bidangBadge.textContent = p.bidang.length + " Bidang";
+        }
+
         document.getElementById("profilSejarah").textContent = p.sejarah;
         document.getElementById("profilVisi").textContent = p.visi;
         document.getElementById("profilMisiList").innerHTML = p.misi.map((m) => `<li>${escapeHTML(m)}</li>`).join("");
-        document.getElementById("profilTujuanList").innerHTML = p.tujuan.map((t) => `<li>${escapeHTML(t)}</li>`).join("");
+        document.getElementById("profilTujuanList").innerHTML = p.tujuan
+          .map(
+            (t, idx) => `
+          <li style="display:flex; align-items:flex-start; justify-content:space-between; gap:0.5rem;">
+            <span>${escapeHTML(t)}</span>
+            <span class="action-row" style="flex-shrink:0;">
+              <button type="button" class="share-btn" data-edit-tujuan="${idx}">Edit</button>
+              <button type="button" class="share-btn" data-delete-tujuan="${idx}">Hapus</button>
+            </span>
+          </li>`
+          )
+          .join("");
         document.getElementById("profilBidangList").innerHTML = p.bidang
           .map(
-            (b) => `
+            (b, idx) => `
           <div style="padding:0.75rem; border-radius:10px; background:var(--surface); border:1px solid var(--border);">
             <div style="font-weight:700; color:var(--green-dark); font-size:0.92rem;">${escapeHTML(b.nama)}</div>
-            <div style="font-size:0.84rem; color:var(--text-muted); margin-top:0.2rem;">${escapeHTML(b.tugas)}</div>
+            <div style="font-size:0.84rem; color:var(--text-muted); margin-top:0.2rem; margin-bottom:0.6rem;">${escapeHTML(b.tugas)}</div>
+            <div class="action-row">
+              <button type="button" class="btn btn-outline-dark btn-sm" data-edit-bidang="${idx}">Edit</button>
+              <button type="button" class="btn btn-danger btn-sm" data-delete-bidang="${idx}">Hapus</button>
+            </div>
           </div>`
           )
           .join("");
 
         document.getElementById("profilPengurusGrid").innerHTML = portalState.struktur
           .map(
-            (s) => `
+            (s, idx) => `
           <div class="card">
             <div class="card-body" style="align-items:center; text-align:center;">
               <img src="${escapeHTML(s.foto)}" alt="${escapeHTML(s.nama)}" class="ketua-avatar" style="width:96px; height:96px; margin-bottom:0.8rem;" onerror="this.src='https://placehold.co/200x200/0f3d26/f6e3a1?text=Pengurus'" />
               <span class="tag-green" style="margin-bottom:0.4rem;">${escapeHTML(s.jabatan)}</span>
               <h3 class="card-title" style="margin-bottom:0.25rem;">${escapeHTML(s.nama)}</h3>
-              <p class="card-excerpt" style="margin-bottom:0;">${escapeHTML(s.bidang)}</p>
-            </div>
-          </div>`
-          )
-          .join("");
-      }
-
-      function renderStruktur() {
-        const badge = document.getElementById("strukturCountBadge");
-        if (badge) {
-          badge.textContent = portalState.struktur.length + " Pengurus";
-        }
-
-        const grid = document.getElementById("strukturGrid");
-        if (!portalState.struktur.length) {
-          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Belum ada data pengurus. Klik tombol "+ Tambah Pengurus" untuk menambahkan.</div>`;
-          return;
-        }
-
-        grid.innerHTML = portalState.struktur
-          .map(
-            (item, idx) => `
-          <div class="card">
-            <div class="card-body">
-              <div style="display:flex; align-items:center; gap:0.85rem; margin-bottom:0.85rem;">
-                <img
-                  src="${escapeHTML(item.foto)}"
-                  alt="${escapeHTML(item.nama)}"
-                  style="width:64px; height:64px; border-radius:50%; object-fit:cover; border:2px solid var(--gold); flex-shrink:0;"
-                  onerror="this.src='https://placehold.co/200x200/0f3d26/f6e3a1?text=Pengurus'"
-                />
-                <div>
-                  <div class="card-meta" style="margin-bottom:0.25rem;">
-                    <span class="tag-gold">#${idx + 1}</span>
-                    <span class="tag-green">${escapeHTML(item.bidang)}</span>
-                  </div>
-                  <h3 class="card-title" style="margin-bottom:0.15rem;">${escapeHTML(item.jabatan)}</h3>
-                  <p style="font-weight:700; color:var(--text-main); font-size:0.92rem; margin:0;">${escapeHTML(item.nama)}</p>
-                </div>
-              </div>
-              <div class="card-footer">
-                <div class="action-row">
-                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-struktur="${idx}">Edit</button>
-                  <button type="button" class="btn btn-danger btn-sm" data-delete-struktur="${idx}">Hapus</button>
-                </div>
+              <p class="card-excerpt" style="margin-bottom:0.75rem;">${escapeHTML(s.bidang)}</p>
+              <div class="action-row" style="justify-content:center;">
+                <button type="button" class="btn btn-outline-dark btn-sm" data-edit-struktur="${idx}">Edit</button>
+                <button type="button" class="btn btn-danger btn-sm" data-delete-struktur="${idx}">Hapus</button>
               </div>
             </div>
           </div>`
@@ -2435,6 +3158,11 @@
           (item) => uiState.prokerBidang === "Semua" || item.bidang === uiState.prokerBidang
         );
 
+        const prokerBadge = document.getElementById("prokerCountBadge");
+        if (prokerBadge) {
+          prokerBadge.textContent = filtered.length + " Program";
+        }
+
         const container = document.getElementById("prokerGrid");
         if (!filtered.length) {
           container.innerHTML = `<div class="empty-state">Belum ada program kerja untuk bidang ini.</div>`;
@@ -2443,7 +3171,9 @@
 
         container.innerHTML = filtered
           .map(
-            (p) => `
+            (p) => {
+              const realIdx = portalState.proker.indexOf(p);
+              return `
           <div class="card">
             <div class="card-body">
               <div class="card-meta">
@@ -2455,9 +3185,14 @@
               <p class="card-excerpt">${escapeHTML(p.deskripsi)}</p>
               <div class="card-footer">
                 <span style="font-size:0.8rem; font-weight:700; color:var(--green-dark);">Status: ${escapeHTML(p.status)}</span>
+                <div class="action-row">
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-proker="${realIdx}">Edit</button>
+                  <button type="button" class="btn btn-danger btn-sm" data-delete-proker="${realIdx}">Hapus</button>
+                </div>
               </div>
             </div>
-          </div>`
+          </div>`;
+            }
           )
           .join("");
       }
@@ -2474,7 +3209,11 @@
               <h3 class="card-title">${escapeHTML(item.judul)}</h3>
               <p class="card-excerpt">${escapeHTML(item.isi)}</p>
               <div class="card-footer">
-                <button type="button" class="btn btn-primary btn-sm" data-read-berita="${escapeHTML(item.id)}">Baca</button>
+                <div class="action-row">
+                  <button type="button" class="btn btn-primary btn-sm" data-read-berita="${escapeHTML(item.id)}">Baca</button>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-berita="${escapeHTML(item.id)}">Edit</button>
+                  <button type="button" class="btn btn-danger btn-sm" data-delete-berita="${escapeHTML(item.id)}">Hapus</button>
+                </div>
                 <div class="share-group">
                   <button type="button" class="share-btn" data-wa="${escapeHTML(item.judul)}">WA</button>
                   <button type="button" class="share-btn" data-fb="${escapeHTML(item.judul)}">FB</button>
@@ -2493,7 +3232,7 @@
           .join("");
 
         const q = uiState.beritaQuery.trim().toLowerCase();
-        const filtered = published.filter((b) => {
+        const filtered = portalState.berita.filter((b) => {
           const matchCat = uiState.beritaCategory === "Semua" || b.kategori === uiState.beritaCategory;
           const matchQ =
             !q ||
@@ -2502,6 +3241,11 @@
             b.penulis.toLowerCase().includes(q);
           return matchCat && matchQ;
         });
+
+        const beritaBadge = document.getElementById("beritaCountBadge");
+        if (beritaBadge) {
+          beritaBadge.textContent = filtered.length + " Berita";
+        }
 
         const grid = document.getElementById("beritaListGrid");
         if (!filtered.length) {
@@ -2512,6 +3256,11 @@
       }
 
       function renderAgenda() {
+        const agendaBadge = document.getElementById("agendaCountBadge");
+        if (agendaBadge) {
+          agendaBadge.textContent = portalState.agenda.length + " Agenda";
+        }
+
         document.getElementById("heroAgendaList").innerHTML = portalState.agenda
           .slice(0, 3)
           .map(
@@ -2557,7 +3306,11 @@
               <p style="font-size:0.84rem; font-weight:600; color:var(--green-dark); margin-bottom:0.45rem;">📍 ${escapeHTML(a.lokasi)}</p>
               <p class="card-excerpt">${escapeHTML(a.deskripsi)}</p>
               <div class="card-footer">
-                <button type="button" class="btn btn-primary btn-sm" data-read-agenda="${escapeHTML(a.id)}">Lihat Poster &amp; Info</button>
+                <div class="action-row">
+                  <button type="button" class="btn btn-primary btn-sm" data-read-agenda="${escapeHTML(a.id)}">Poster &amp; Info</button>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-edit-agenda="${escapeHTML(a.id)}">Edit</button>
+                  <button type="button" class="btn btn-danger btn-sm" data-delete-agenda="${escapeHTML(a.id)}">Hapus</button>
+                </div>
               </div>
             </div>
           </div>`
@@ -2764,9 +3517,14 @@
           return matchJenjang && matchQ;
         });
 
+        const gudepBadge = document.getElementById("gudepCountBadge");
+        if (gudepBadge) {
+          gudepBadge.textContent = filtered.length + " Gudep";
+        }
+
         const tbody = document.getElementById("gudepTableBody");
         if (!filtered.length) {
-          tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:1.5rem; color:var(--text-muted);">Data Gugus Depan tidak ditemukan.</td></tr>`;
+          tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:1.5rem; color:var(--text-muted);">Data Gugus Depan tidak ditemukan.</td></tr>`;
           return;
         }
 
@@ -2779,6 +3537,12 @@
             <td><span class="tag-gold">${escapeHTML(g.jenjang)}</span></td>
             <td>${escapeHTML(g.desa)}</td>
             <td>${escapeHTML(g.pembina)}</td>
+            <td>
+              <div class="action-row">
+                <button type="button" class="btn btn-outline-dark btn-sm" data-edit-gudep="${escapeHTML(g.id)}">Edit</button>
+                <button type="button" class="btn btn-danger btn-sm" data-delete-gudep="${escapeHTML(g.id)}">Hapus</button>
+              </div>
+            </td>
           </tr>`
           )
           .join("");
@@ -2872,6 +3636,42 @@
           openStrukturFormModal(null);
         });
 
+        document.getElementById("editProfilBtn").addEventListener("click", () => {
+          openProfilFormModal();
+        });
+
+        document.getElementById("addBidangBtn").addEventListener("click", () => {
+          openBidangFormModal(null);
+        });
+
+        document.getElementById("addBidangPanelBtn").addEventListener("click", () => {
+          openBidangFormModal(null);
+        });
+
+        document.getElementById("addTujuanBtn").addEventListener("click", () => {
+          openTujuanFormModal(null);
+        });
+
+        document.getElementById("addPengurusProfilBtn").addEventListener("click", () => {
+          openStrukturFormModal(null);
+        });
+
+        document.getElementById("addProkerBtn").addEventListener("click", () => {
+          openProkerFormModal(null);
+        });
+
+        document.getElementById("addBeritaBtn").addEventListener("click", () => {
+          openBeritaFormModal(null);
+        });
+
+        document.getElementById("addAgendaBtn").addEventListener("click", () => {
+          openAgendaFormModal(null);
+        });
+
+        document.getElementById("addGudepBtn").addEventListener("click", () => {
+          openGudepFormModal(null);
+        });
+
         document.addEventListener("click", (e) => {
           const readBeritaId = e.target.closest("[data-read-berita]")?.getAttribute("data-read-berita");
           if (readBeritaId) {
@@ -2950,6 +3750,81 @@
           const deleteStrukturIdx = e.target.closest("[data-delete-struktur]")?.getAttribute("data-delete-struktur");
           if (deleteStrukturIdx !== undefined && deleteStrukturIdx !== null) {
             deleteStrukturItem(Number(deleteStrukturIdx));
+            return;
+          }
+
+          const editBidangIdx = e.target.closest("[data-edit-bidang]")?.getAttribute("data-edit-bidang");
+          if (editBidangIdx !== undefined && editBidangIdx !== null) {
+            openBidangFormModal(Number(editBidangIdx));
+            return;
+          }
+
+          const deleteBidangIdx = e.target.closest("[data-delete-bidang]")?.getAttribute("data-delete-bidang");
+          if (deleteBidangIdx !== undefined && deleteBidangIdx !== null) {
+            deleteBidangItem(Number(deleteBidangIdx));
+            return;
+          }
+
+          const editTujuanIdx = e.target.closest("[data-edit-tujuan]")?.getAttribute("data-edit-tujuan");
+          if (editTujuanIdx !== undefined && editTujuanIdx !== null) {
+            openTujuanFormModal(Number(editTujuanIdx));
+            return;
+          }
+
+          const deleteTujuanIdx = e.target.closest("[data-delete-tujuan]")?.getAttribute("data-delete-tujuan");
+          if (deleteTujuanIdx !== undefined && deleteTujuanIdx !== null) {
+            deleteTujuanItem(Number(deleteTujuanIdx));
+            return;
+          }
+
+          const editProkerIdx = e.target.closest("[data-edit-proker]")?.getAttribute("data-edit-proker");
+          if (editProkerIdx !== undefined && editProkerIdx !== null) {
+            openProkerFormModal(Number(editProkerIdx));
+            return;
+          }
+
+          const deleteProkerIdx = e.target.closest("[data-delete-proker]")?.getAttribute("data-delete-proker");
+          if (deleteProkerIdx !== undefined && deleteProkerIdx !== null) {
+            deleteProkerItem(Number(deleteProkerIdx));
+            return;
+          }
+
+          const editBeritaId = e.target.closest("[data-edit-berita]")?.getAttribute("data-edit-berita");
+          if (editBeritaId) {
+            const item = portalState.berita.find((b) => b.id === editBeritaId);
+            if (item) openBeritaFormModal(item);
+            return;
+          }
+
+          const deleteBeritaId = e.target.closest("[data-delete-berita]")?.getAttribute("data-delete-berita");
+          if (deleteBeritaId) {
+            deleteBeritaItem(deleteBeritaId);
+            return;
+          }
+
+          const editAgendaId = e.target.closest("[data-edit-agenda]")?.getAttribute("data-edit-agenda");
+          if (editAgendaId) {
+            const item = portalState.agenda.find((a) => a.id === editAgendaId);
+            if (item) openAgendaFormModal(item);
+            return;
+          }
+
+          const deleteAgendaId = e.target.closest("[data-delete-agenda]")?.getAttribute("data-delete-agenda");
+          if (deleteAgendaId) {
+            deleteAgendaItem(deleteAgendaId);
+            return;
+          }
+
+          const editGudepId = e.target.closest("[data-edit-gudep]")?.getAttribute("data-edit-gudep");
+          if (editGudepId) {
+            const item = portalState.gudep.find((g) => g.id === editGudepId);
+            if (item) openGudepFormModal(item);
+            return;
+          }
+
+          const deleteGudepId = e.target.closest("[data-delete-gudep]")?.getAttribute("data-delete-gudep");
+          if (deleteGudepId) {
+            deleteGudepItem(deleteGudepId);
             return;
           }
 

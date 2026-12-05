@@ -1831,14 +1831,17 @@
           </div>
 
           <div class="info-panel" style="display:flex; align-items:center; gap:0.95rem; border-left:4px solid var(--green-dark);">
-            <div style="width:60px; height:60px; border-radius:50%; background:var(--green-light); color:var(--green-dark); border:2px solid var(--green-dark); display:grid; place-items:center; font-weight:800; font-size:0.95rem; flex-shrink:0;">
-              A2
-            </div>
+            <img
+              src="https://iili.io/oo8icw7.jpg"
+              alt="Admin 2 - Hilmi Restu Fadhilah Ramadhan, S.Pd"
+              style="width:60px; height:60px; border-radius:50%; object-fit:cover; border:2px solid var(--green-dark); flex-shrink:0;"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x120/1b5e3a/f6e3a1?text=Admin+2';"
+            />
             <div style="flex:1; min-width:0;">
               <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin-bottom:0.2rem;">
                 <span class="tag-green">Admin 2 • Tambah, Edit &amp; Hapus</span>
               </div>
-              <div style="font-weight:800; color:var(--green-dark); font-size:0.98rem;">Admin 2 Kwarran Cisaga</div>
+              <div style="font-weight:800; color:var(--green-dark); font-size:0.98rem;">Hilmi Restu Fadhilah Ramadhan, S.Pd</div>
               <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:0.45rem;">admin2.cisaga@pramuka-demo.id</div>
               <div class="action-row">
                 <button type="button" class="btn btn-soft btn-sm" id="quickLoginAdmin2Btn">Masuk Admin 2</button>
@@ -2235,7 +2238,7 @@
       ],
       akunAdmin: [
         { id: "acc-1", nama: "Eti, S.Pd.SD", email: "admin1.cisaga@pramuka-demo.id", role: "super_admin", foto: "https://iili.io/oovFAYP.jpg", tanggal: "2026-11-15", status: "Aktif" },
-        { id: "acc-2", nama: "Admin 2 Kwarran Cisaga", email: "admin2.cisaga@pramuka-demo.id", role: "admin_2", foto: "https://placehold.co/300x300/1b5e3a/f6e3a1?text=Admin+2", tanggal: "2026-11-16", status: "Aktif" }
+        { id: "acc-2", nama: "Hilmi Restu Fadhilah Ramadhan, S.Pd", email: "admin2.cisaga@pramuka-demo.id", role: "admin_2", foto: "https://iili.io/oo8icw7.jpg", tanggal: "2026-11-16", status: "Aktif" }
       ],
       kontak: {
         alamat: "Jl Raya Cisaga Rancah No. 10, Kecamatan Cisaga, Kabupaten Ciamis, Jawa Barat 46386",
@@ -5389,7 +5392,7 @@
         uiState.currentRole = "admin_2";
         updateSessionBadges();
         renderAdminDashboard();
-        showToast("Masuk sebagai Admin 2 (Akses Tambah, Edit & Hapus).");
+        showToast("Masuk sebagai Admin 2: Hilmi Restu Fadhilah Ramadhan, S.Pd (Akses Tambah, Edit & Hapus).");
       });
 
       document.getElementById("goAkunAdminModBtn").addEventListener("click", () => {
